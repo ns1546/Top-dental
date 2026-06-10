@@ -1,0 +1,1086 @@
+﻿Top Dental- Cosmetic Dentistry, Implants & Orthodontics | Gazipur
+01843-694400 / 01717-079593
+Shimultali Branch, Gazipur
+Open Daily: 4:00 PM - 9:30 PM
+বাং
+BM&DC Registered
+Home
+Services
+Doctors
+Book Appointment
+.hero {
+      position: relative;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #003d4f 0%, #005f73 25%, #0a9396 50%, #1a6b8a 75%, #023e8a 100%);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column
+    }
+
+    .hero-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(60px);
+      pointer-events: none;
+      animation: orbFloat 8s ease-in-out infinite
+    }
+
+    .hero-orb-1 {
+      width: 500px;
+      height: 500px;
+      background: rgba(10, 147, 150, .35);
+      top: -100px;
+      left: -100px
+    }
+
+    .hero-orb-2 {
+      width: 400px;
+      height: 400px;
+      background: rgba(0, 180, 216, .25);
+      bottom: -50px;
+      right: 20%;
+      animation-delay: 3s
+    }
+
+    .hero-orb-3 {
+      width: 300px;
+      height: 300px;
+      background: rgba(255, 111, 0, .15);
+      top: 30%;
+      right: -80px;
+      animation-delay: 5s
+    }
+
+    @keyframes orbFloat {
+
+      0%,
+      100% {
+        transform: translate(0, 0) scale(1)
+      }
+
+      33% {
+        transform: translate(30px, -30px) scale(1.05)
+      }
+
+      66% {
+        transform: translate(-20px, 20px) scale(.95)
+      }
+    }
+
+    #heroCanvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: .4;
+      pointer-events: none
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .55fr .85fr;
+      align-items: center;
+      gap: 0;
+      flex: 1;
+      padding: 90px 0 0;
+      position: relative;
+      z-index: 2
+    }
+
+    .hero-left {
+      padding-bottom: 50px;
+      padding-right: 10px
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1.5px solid rgba(255, 255, 255, .4);
+      background: rgba(255, 255, 255, .08);
+      backdrop-filter: blur(10px);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 7px 18px;
+      border-radius: 50px;
+      margin-bottom: 24px;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      animation: fadeUp .8s ease both
+    }
+
+    .hero-h1 {
+      font-size: clamp(40px, 4.8vw, 72px);
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.05;
+      margin-bottom: 20px;
+      font-family: var(--font);
+      letter-spacing: -0.03em;
+      animation: fadeUp .9s ease .1s both
+    }
+
+    .hero-h1 .aword {
+      position: relative;
+      display: inline-block;
+      color: #FFD60A;
+      text-shadow: 0 0 40px rgba(255, 214, 10, .4)
+    }
+
+    .hero-h1 .aword::after {
+      content: '';
+      position: absolute;
+      bottom: 4px;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: #FFD60A;
+      border-radius: 2px;
+      transform: scaleX(0);
+      transform-origin: left;
+      animation: ulIn 1s ease .8s both
+    }
+
+    @keyframes ulIn {
+      to {
+        transform: scaleX(1)
+      }
+    }
+
+    .hero-p {
+      font-size: 16px;
+      color: rgba(255, 255, 255, .82);
+      line-height: 1.8;
+      margin-bottom: 36px;
+      max-width: 400px;
+      animation: fadeUp .9s ease .2s both
+    }
+
+    .hero-cta-row {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 48px;
+      animation: fadeUp .9s ease .3s both
+    }
+
+    .hero-review {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      animation: fadeUp .9s ease .4s both
+    }
+
+    .hero-avatars {
+      display: flex
+    }
+
+    .hero-avatars img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 2.5px solid rgba(255, 255, 255, .8);
+      object-fit: contain;
+      margin-left: -10px
+    }
+
+    .hero-avatars img:first-child {
+      margin-left: 0
+    }
+
+    .hero-cnt {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, .2);
+      backdrop-filter: blur(6px);
+      border: 2px solid rgba(255, 255, 255, .5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      font-weight: 800;
+      color: #fff;
+      margin-left: -10px
+    }
+
+    .hero-review-text .stars {
+      color: #FFD60A;
+      font-size: 12px;
+      display: flex;
+      gap: 2px;
+      margin-bottom: 3px
+    }
+
+    .hero-review-text strong {
+      display: block;
+      font-size: 14px;
+      font-weight: 800;
+      color: #fff
+    }
+
+    .hero-review-text span {
+      font-size: 12px;
+      color: rgba(255, 255, 255, .7)
+    }
+
+    .hero-sep {
+      width: 1px;
+      height: 36px;
+      background: rgba(255, 255, 255, .25)
+    }
+
+    .hero-stat strong {
+      display: block;
+      font-size: 22px;
+      font-weight: 900;
+      color: #FFD60A;
+      line-height: 1;
+      text-align: center
+    }
+
+    .hero-stat span {
+      font-size: 11px;
+      color: rgba(255, 255, 255, .7);
+      text-transform: uppercase;
+      letter-spacing: .06em
+    }
+
+    .hero-center {
+      position: relative;
+      align-self: flex-end;
+      display: flex;
+      justify-content: center
+    }
+
+    .hero-photo-frame {
+      position: relative;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end
+    }
+
+    .hero-ring {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 340px;
+      height: 340px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 255, 255, .12) 0%, transparent 70%);
+      border: 2px solid rgba(255, 255, 255, .12);
+      animation: ringPulse 3s ease-in-out infinite
+    }
+
+    .hero-ring-2 {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, .08);
+      animation: ringPulse 3s ease-in-out infinite .5s
+    }
+
+    @keyframes ringPulse {
+
+      0%,
+      100% {
+        transform: translateX(-50%) scale(1);
+        opacity: 1
+      }
+
+      50% {
+        transform: translateX(-50%) scale(1.06);
+        opacity: .6
+      }
+    }
+
+    .hero-photo {
+      height: 620px;
+      position: relative;
+      z-index: 1
+    }
+
+    .hero-photo img {
+      height: 100%;
+      width: auto;
+      object-fit: contain;
+      object-position: bottom center;
+      filter: drop-shadow(0 30px 60px rgba(0, 0, 0, .35));
+      animation: heroIn 1.2s ease .2s both
+    }
+
+    @keyframes heroIn {
+      from {
+        opacity: 0;
+        transform: translateY(40px)
+      }
+
+      to {
+        opacity: 1;
+        transform: none
+      }
+    }
+
+    .hero-badge {
+      position: absolute;
+      background: rgba(255, 255, 255, .14);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, .25);
+      border-radius: 16px;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, .2);
+      z-index: 3
+    }
+
+    .hero-badge-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+      animation: floatBadge 4s ease-in-out infinite
+    }
+
+    .hero-badge-text strong {
+      display: block;
+      font-size: 14px;
+      font-weight: 800;
+      color: #fff
+    }
+
+    .hero-badge-text span {
+      font-size: 12px;
+      color: rgba(255, 255, 255, .75)
+    }
+
+    .badge-sterile {
+      top: 60px;
+      left: -50px
+    }
+
+    .badge-sterile .hero-badge-icon {
+      background: rgba(74, 222, 128, .2);
+      color: #4ade80;
+      animation-delay: 0s
+    }
+
+    .badge-cert {
+      bottom: 120px;
+      left: -40px
+    }
+
+    .badge-cert .hero-badge-icon {
+      background: rgba(255, 214, 10, .2);
+      color: #FFD60A;
+      animation-delay: 2s
+    }
+
+    .badge-top {
+      top: 40%;
+      right: -40px
+    }
+
+    .badge-top .hero-badge-icon {
+      background: rgba(255, 111, 0, .2);
+      color: #FF6F00;
+      animation-delay: 1s
+    }
+
+    @keyframes floatBadge {
+
+      0%,
+      100% {
+        transform: translateY(0)
+      }
+
+      50% {
+        transform: translateY(-10px)
+      }
+    }
+
+    .hero-form-wrap {
+      align-self: start;
+      padding-top: 24px;
+      padding-left: 24px;
+      animation: fadeLeft 1s ease .2s both
+    }
+
+    @keyframes fadeLeft {
+      from {
+        opacity: 0;
+        transform: translateX(30px)
+      }
+
+      to {
+        opacity: 1;
+        transform: none
+      }
+    }
+
+        .hero-form-card {
+      background: #ffffff;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 24px 80px rgba(15, 23, 42, .15);
+      border: 1px solid rgba(0,0,0,0.05);
+    }
+
+    .hero-form-head {
+      background: var(--blue);
+      padding: 24px 28px;
+      text-align: center;
+    }
+
+    .hero-form-head h3 {
+      font-size: 20px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+
+    .hero-form-head p {
+      font-size: 13.5px;
+      color: rgba(255, 255, 255, .9);
+    }
+
+    .hero-form-body {
+      padding: 28px 28px;
+    }
+
+    .hf-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+
+    .hf-field {
+      margin-bottom: 14px;
+    }
+
+    .hf-input-wrap {
+      position: relative;
+    }
+
+    .hf-input-wrap i {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--mist);
+      font-size: 14px;
+      pointer-events: none;
+    }
+
+    .hf-input-wrap input,
+    .hf-input-wrap select {
+      width: 100%;
+      padding: 13px 14px 13px 40px;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      font-family: var(--font);
+      font-size: 14px;
+      color: var(--navy);
+      background: var(--off);
+      transition: all .2s;
+    }
+
+    .hf-input-wrap select {
+      appearance: none;
+      -webkit-appearance: none;
+      background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%2364748B%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+      background-repeat: no-repeat;
+      background-position: right 14px top 50%;
+      background-size: 10px auto;
+    }
+
+    .hf-input-wrap input:focus,
+    .hf-input-wrap select:focus {
+      outline: none;
+      border-color: var(--blue);
+      box-shadow: 0 0 0 4px rgba(37, 99, 235, .12);
+      background: #fff;
+    }
+
+    .hf-btn {
+      width: 100%;
+      padding: 15px;
+      font-size: 15px;
+      font-weight: 800;
+      border-radius: 12px;
+      background: var(--blue);
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      font-family: var(--font);
+      transition: all .3s;
+      margin-top: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .hf-btn:hover {
+      background: var(--blue-dk);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(37, 99, 235, .35);
+    }
+    
+    .hf-btn.loading {
+      background: var(--navy);
+      pointer-events: none;
+    }
+    
+    .hf-btn.loading i {
+      animation: spin 1s linear infinite;
+    }
+    
+    .hf-btn.success {
+      background: #10B981 !important;
+      pointer-events: none;
+      animation: pop .5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+    
+    @keyframes spin { 100% { transform: rotate(360deg); } }
+    @keyframes pop {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+      100% { transform: scale(1); }
+    }
+
+    .hero-tooth-bg {
+      position: absolute;
+      right: -40px;
+      top: 50%;
+      transform: translateY(-50%);
+      opacity: .04;
+      pointer-events: none;
+      width: 600px;
+      z-index: 1
+    }
+
+    .tooth-frame-wrap {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      height: 580px
+    }
+
+    .tooth-glow-svg {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      filter: drop-shadow(0 0 24px rgba(255, 255, 255, .22)) drop-shadow(0 0 60px rgba(0, 180, 216, .35));
+      z-index: 0;
+      pointer-events: none
+    }
+
+    .tooth-img-clip {
+      clip-path: path('M 0,150 Q 0,0 150,0 Q 300,0 300,150 L 300,420 Q 300,460 260,460 L 40,460 Q 0,460 0,420 Z');
+      width: 300px;
+      height: 460px;
+      position: relative;
+      z-index: 1;
+      overflow: hidden;
+      animation: heroIn 1.2s ease .2s both
+    }
+
+    .tooth-img-clip img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center 5%
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(28px)
+      }
+
+      to {
+        opacity: 1;
+        transform: none
+      }
+    }
+
+    .hero-wave {
+      display: block;
+      width: 100%;
+      overflow: hidden;
+      line-height: 0;
+      margin-top: auto;
+      position: relative;
+      z-index: 2
+    }
+
+    .hero-wave svg {
+      display: block;
+      width: 100%
+    }
+
+    @media(max-width:1200px) {
+      .hero-grid {
+        grid-template-columns: 1fr 360px
+      }
+
+      .hero-center {
+        display: none
+      }
+    }
+
+    @media(max-width:800px) {
+      .hero-grid {
+        grid-template-columns: 1fr
+      }
+
+      .hero-form-wrap {
+        padding-left: 0
+      }
+    }
+Gazipur's
+            Most Trusted Dental Clinic
+More Than
+5 Years
+of Excellence
+Our specialist surgeons handle the most complex dental cases with sophisticated technology,
+            absolute precision, and zero pain.
+Our Services
++10k
+4.9 / 5.0 Rating
+1,000+ verified reviews
+Branches
+Or call us:
+01843-694400
+Select Doctor
+Dr. S. M. Ashraful Islam (Apu)
+Dr. Nusrat Jahan Anni
+Any Available Doctor
+Select Treatment
+Dental Implant
+Root Canal Treatment
+Composite Veneers
+Dental Laser Treatment
+Scaling & Polishing
+Midline Diastema
+Dental Braces
+Mother & Child Care
+Wisdom Teeth Removal
+Dental Crowns
+Clear Aligners
+General Consultation
+Confirm Appointment
+(function () {
+      var c = document.getElementById('heroCanvas');
+      if (!c) return;
+      var ctx = c.getContext('2d');
+      var pts = [];
+      function resize() { c.width = c.offsetWidth; c.height = c.offsetHeight; }
+      resize(); window.addEventListener('resize', resize);
+      for (var i = 0; i
+c.width) p.vx *= -1;
+          if (p.y
+c.height) p.vy *= -1;
+          ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(255,255,255,' + p.a + ')'; ctx.fill();
+        });
+        for (var i = 0; i
+10,000+
+Patients Treated
+12+
+Dental Treatments
+Modern Clinics
+4.9 / 5
+Patient Rating
+Why Choose Us
+Gazipur's Most Trusted
+Dental Specialists
+Specialist expertise, genuine compassion  in a fully sterile, modern clinical environment.
+BDS Specialist Surgeons
+BMDC registered surgeons trained at Dhaka University with years of specialized clinical experience.
+Painless Procedures
+Modern local anaesthetic techniques and a gentle approach ensure every visit is completely comfortable.
+100% Sterilized
+Fully autoclaved instruments and international hygiene protocols ensure your absolute safety.
+Advanced Technology
+Digital X-ray, rotary endodontics, and modern implant systems for precise and efficient results.
+Our Treatments
+Comprehensive Dental
+Services Under One Roof
+From routine care to complex procedures  our specialist team handles it all with precision and care.
+Permanent titanium implant posts with custom ceramic crowns to seamlessly replace missing teeth.
+Learn More
+Advanced, 100% painless rotary therapy to save infected teeth and preserve your natural smile.
+Custom-sculpted aesthetic veneers to restore color, shape, and perfect your smile.
+Precise laser tools for modern suture-free, bleed-free, and pain-free clinical treatments.
+Scaling  Polishing
+Professional deep scaling and polishing to remove plaque, stains, and restore fresh breath.
+Premium composite bonding and alignment to close gaps between your front teeth naturally.
+Highly effective metal and aesthetic ceramic braces to straighten crooked teeth precisely.
+Mother  Child Care
+Gentle preventive pediatric dental care and comprehensive family plans for mothers and kids.
+Safe and painless extraction of impacted third molars in a completely sterile setting.
+Durable ceramic and zirconia caps to restore strength and structure to broken teeth.
+Virtually invisible aligner trays to straighten your teeth comfortably without metal wires.
+Detailed oral health checks, clinical diagnostics, and comprehensive preventative checkups.
+View All Services
+Years of
+Excellence
+About Our Clinic
+Gazipur's Premier
+Dental Care Centre
+Founded by Dr. S.M. Ashraful Islam (Apu), Top Dental was built with a single mission: make world-class dental care accessible to every family in Gazipur. With over 7 years of specialist practice, we have treated over 10,000 patients at our state-of-the-art branch.
+BMDC Registered Specialist Dental Surgeons
+100% Sterilized  international safety standards
+Modern digital X-ray and rotary endodontic systems
+Dedicated mother  child dental care programme
+Two conveniently located branches across Gazipur
+Meet Our Doctors
+Book Now
+The Specialists
+Meet Our Expert
+Dental Surgeons
+Led by elite BDS surgeons from Dhaka University, combining rigorous academic training with real-world clinical excellence.
+BMDC Reg: 8991
+Medical Officer  Dental Surgeon
+BDS  Dhaka University
+PGT (Oral  Maxillofacial Surgery)
+PGT (Conservative Dentistry  Endodontics)
+Special Trained in Implant  Orthodontics
+Book Dr. Apu
+BMDC Reg: 11925
+Oral  Dental Surgeon
+Special Trained in Rotary Endodontics
+Book Dr. Ani
+Visit Us
+Two Modern Clinics
+Across Gazipur
+The same world-class standard of care at two convenient locations.
+Joydebpur Headquarters
+Address
+B.I.D.C Road, Joydebpur Bus Stand (Near Zumur Cinema Hall), Gazipur-1700
+Open Days
+Sun, Mon, Wed, Thu  4:00 PM to 9:30 PM
+Direct Line
+Book at This Branch
+Shimultali Branch
+434, Shop A/2, Habib Complex, Shimultali, Ward-24, Gazipur-1703
+Fri, Sat, Tue  4:00 PM to 9:30 PM
+01717-079593
+Ready for Your Perfect Smile?
+Schedule your consultation today  painless, transparent, and tailored to you.
+Dr. Apu's Top Dental  Gazipur's most advanced, painless dental clinic. Specialist BDS surgeons. Cosmetic Dentistry, Orthodontics  Implant Centre.
+Quick Links
+Our Doctors
+Treatments
+Dental Implants
+Root Canal
+Orthodontics
+Cosmetic Dentistry
+Oral Surgery
+Contact
+Helpline
+Headquarters
+B.I.D.C Road, Joydebpur Bus Stand, Gazipur-1700
+Hours
+4:00 PM  9:30 PM Daily
+2025 Top Dental Clinic, Gazipur. All rights reserved. BMDC Registered.
+Cosmetic Dentistry  Orthodontics  Implant Centre
+function heroFormSubmit(e) {
+      e.preventDefault();
+      const form = e.target;
+      const btn = form.querySelector('.hf-btn');
+      const originalHtml = btn.innerHTML;
+      
+      btn.classList.add('loading');
+      btn.innerHTML = 'Processing...
+';
+      
+      const data = new FormData(form);
+      const gfd = new URLSearchParams();
+      gfd.append('entry.594877297', data.get('fullName') || '');
+      gfd.append('entry.1032136079', data.get('phone') || '');
+      gfd.append('entry.1038614004', data.get('email') || '');
+      gfd.append('entry.2067120929', data.get('treatment') || '');
+      gfd.append('entry.829868385', data.get('date') || '');
+      gfd.append('entry.614913213', data.get('doctor') || 'Any Available Doctor');
+      gfd.append('entry.871642070', '(Quick Book)');
+      fetch('https://docs.google.com/forms/d/e/1FAIpQLSf7p9tPMNVA7xnhU3jPF3cjy4vPyQZDl_v4dIFDaCWA2UN4og/formResponse', {
+        method: 'POST', mode: 'no-cors',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: gfd
+      }).then(() => {
+        btn.classList.remove('loading');
+        btn.classList.add('success');
+        btn.innerHTML = 'Confirmed!
+';
+        setTimeout(() => { btn.innerHTML = originalHtml; btn.classList.remove('success'); form.reset(); }, 4000);
+      }).catch(() => {
+        btn.classList.remove('loading');
+        btn.innerHTML = 'Error. Call Us!
+';
+        btn.style.background = '#ef4444';
+        setTimeout(() => { btn.innerHTML = originalHtml; btn.style.background = ''; }, 4000);
+      });
+    }
+Services | Top Dental – Gazipur
+.svc-block{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;margin-bottom:90px}
+    .svc-block.rev{direction:rtl}
+    .svc-block.rev>*{direction:ltr}
+    .svc-block-img{border-radius:var(--r2);overflow:hidden;height:400px;position:relative;box-shadow:var(--sh-md);border:1px solid var(--border);}
+    .svc-block-img img{width:100%;height:100%;object-fit:cover}
+    .svc-block-img::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(37,99,235,.12),transparent)}
+    .svc-step{font-size:56px;font-weight:900;color:var(--blue);line-height:1;margin-bottom:8px;font-family:var(--font)}
+    .svc-block-content h2{font-family:var(--sans);font-size:36px;color:var(--navy);margin-bottom:14px;font-weight:800;letter-spacing:-0.02em;}
+    .svc-block-content p{font-size:16px;color:var(--mist);line-height:1.6;margin-bottom:24px}
+    .svc-check{display:flex;flex-direction:column;gap:16px;margin-bottom:32px}
+    .svc-check li{display:flex;align-items:flex-start;gap:12px;font-size:15px;font-weight:600;color:var(--navy)}
+    .svc-check i{color:var(--gold);margin-top:2px;flex-shrink:0;font-size:18px;}
+    @media(max-width:800px){.svc-block,.svc-block.rev{grid-template-columns:1fr;direction:ltr}.svc-block-img{height:280px}}
+Joydebpur & Shimultali, Gazipur
+What We Offer
+Our Dental Treatments
+Advanced, painless dental care by BM&DC certified specialist surgeons — using world-class technology right here in Gazipur.
+Dental Implant Surgery
+The gold standard for replacing missing teeth. We use high-quality biocompatible titanium implants that integrate naturally with your jawbone — restoring full chewing function, aesthetics, and confidence for a lifetime.
+Permanent biocompatible titanium implants
+Looks and functions exactly like natural teeth
+Preserves structural jawbone integrity
+Restores full biting and chewing capabilities
+Book Consultation
+Rotary Root Canal Therapy
+Don't lose your natural tooth to pain and infection. Our specialist surgeons use modern rotary endodontic instruments to perform 100% painless root canal therapy — saving your tooth and eliminating infection efficiently.
+100% painless rotary instrument technique
+Clears deep pulp infection and prevents abscesses
+Safely preserves your organic tooth structure
+Fast recovery, often in a single appointment
+Composite Veneers & Smile Makeovers
+Instantly transform the aesthetics of your smile. Custom-sculpted premium composite veneers are meticulously layered onto the front of your teeth to correct discoloration, minor misalignments, chips, and gaps with a stunningly natural result.
+Ultra-thin, realistic aesthetic material
+Corrects deep staining, chips, and wear
+Minimally invasive with immediate results
+Completely custom shade matching
+Advanced Dental Laser Treatment
+Experience the next generation of dental care. Low-level clinical lasers allow our specialists to perform soft-tissue surgeries, cavity preparations, and sterilizations with absolute precision, zero needles, and virtually no post-operative bleeding.
+Highly precise clinical laser technology
+Virtually needle-free and stitch-free procedures
+Drastically reduced healing time and bleeding
+Minimizes discomfort and bacterial risk
+Ultrasonic Scaling & Polishing
+Deep, therapeutic cleaning to maintain glowing dental hygiene. Using state-of-the-art ultrasonic scalers, we remove hard calculus, tartar, and bacterial plaque that normal brushing cannot reach, followed by active air-flow polishing for stain removal.
+Advanced ultrasonic plaque and tartar removal
+Thorough water-spray stain polishing
+Prevents gingivitis and periodontal diseases
+Delivers ultra-fresh breath and cleaner gums
+Midline Diastema Correction
+Correct spaces between your front teeth beautifully and quickly. We employ high-end composite bonding and smile-design principles to seamlessly close your midline diastema, creating a balanced, harmonious, and confident smile in just a single clinical session.
+Seamless composite bonding gap closure
+Highly conservative; no healthy tooth removal
+Completed in a single convenient clinical visit
+Custom shade-blending for absolute realism
+Orthodontic Braces & Alignment
+Achieve a perfectly straight, beautiful smile at any age. We provide precision orthodontic treatments using metal braces, ceramic braces, and modern clear aligners — ensuring maximum comfort throughout.
+High-grade traditional metal fixed braces
+Discrete tooth-colored ceramic brackets
+Resolves overbites, underbites, and crowding
+Full orthodontic progress monitoring included
+Mother & Child Dental Care
+Ensuring dental health from pregnancy to childhood. Our dedicated program focuses on maternal oral health guidelines and gentle, stress-free pediatric dentistry, including fluoride treatments, pit & fissure sealants, and early developmental reviews.
+Safe maternal clinical dental checkups
+Friendly, anxiety-free pediatric atmosphere
+Fluoride varnishes and molar fissure sealants
+Early detection of orthodontic alignment issues
+Surgical Wisdom Teeth Extraction
+Relieve pressure, pain, and crowding. Impacted or improperly aligned third molars are carefully removed by our expert oral surgeons using painless anesthetic protocols, sterile tools, and detailed recovery guidance.
+Expert painless extraction of impacted molars
+Prevents damage to neighboring teeth and nerves
+Suture and sterile wound healing management
+Comprehensive post-operative checkups
+Premium Dental Crowns & Caps
+Restore and protect heavily decayed or structurally damaged teeth. Our custom ceramic, porcelain, and zirconia crowns are fabricated to perfectly match the shape, size, and shade of your surrounding teeth, providing absolute longevity and chewing strength.
+High-durability porcelain-fused and solid zirconia
+Restores chewing power to damaged molars
+Seamlessly fits your natural occlusion/bite
+Fully biocompatible and stain-resistant caps
+Clear Aligners (Invisible Braces)
+The modern, invisible way to straighten your teeth. Clear aligners use a sequence of custom-made, transparent, medical-grade plastic trays to gently shift your teeth into position. They are completely removable for easy eating and brushing.
+Virtually invisible transparent aligner trays
+Removable for simple eating and flossing
+Comfortable, smooth plastic with zero wires
+Fully digitized smile tracking and planning
+General Dental Consultation
+The cornerstone of a lifetime of healthy smiles. A comprehensive oral exam including dental diagnostics, early-stage cavity detection, gum health probing, digital X-rays, and customized preventative dental plans tailored just for you.
+Complete clinical dental and gum checkups
+High-definition diagnostic tools
+Custom preventive care instructions
+Tailored treatment plans with full pricing transparency
+Not Sure Which Treatment You Need?
+Our specialists will evaluate and recommend the best plan — free at your first consultation.
+Book Free Consultation
+Call Now
+2025 Top Dental Clinic. All rights reserved.
+← Back to Home
+Our Doctors | Top Dental – Gazipur
+.doc-full{display:grid;grid-template-columns:380px 1fr;gap:0;border-radius:var(--r2);overflow:hidden;border:1px solid var(--border);background:#fff;margin-bottom:48px;transition:all .35s var(--ease); box-shadow:var(--sh-md);}
+    .doc-full:hover{box-shadow:var(--sh-lg);transform:translateY(-4px); border-color:var(--border-dk);}
+    .doc-full.rev{grid-template-columns:1fr 380px}
+    .doc-full.rev .doc-full-photo{order:2; border-left:1px solid var(--border); border-right:none;}
+    .doc-full.rev .doc-full-info{order:1}
+    .doc-full-photo{overflow:hidden; background: white; border-right:1px solid var(--border); display: flex; align-items: center; justify-content: center;}
+    .doc-full-photo img{width:100%;height:100%;object-fit:contain;object-position:center;transition:transform .5s var(--ease);}
+    .doc-full:hover .doc-full-photo img{transform:scale(1.04)}
+    .doc-full-info{padding:50px;display:flex;flex-direction:column}
+    .doc-full-reg{display:inline-flex;align-items:center;gap:7px;background:rgba(37,99,235,.1);color:var(--gold);font-size:12px;font-weight:700;padding:6px 14px;border-radius:8px;margin-bottom:16px;align-self:flex-start;letter-spacing:.04em}
+    .doc-bar{width:50px;height:4px;background:var(--gold);border-radius:4px;margin-bottom:20px}
+    .doc-full-name{font-family:var(--sans);font-size:36px;color:var(--navy);margin-bottom:6px;font-weight:800;letter-spacing:-0.02em;}
+    .doc-full-bn{font-size:16px;color:var(--mist);margin-bottom:12px; font-weight: 500;}
+    .doc-full-role{font-size:15px;font-weight:700;color:var(--gold);margin-bottom:8px;display:flex;align-items:center;gap:8px}
+    .doc-full-desc{font-size:16px;color:var(--mist);line-height:1.6;margin-bottom:32px}
+    .doc-qual-cols{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:32px}
+    .doc-qual-col h5{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--navy);margin-bottom:16px}
+    .doc-qual-col ul{display:flex;flex-direction:column;gap:12px}
+    .doc-qual-col li{display:flex;align-items:flex-start;gap:10px;font-size:15px;color:var(--navy);font-weight:500;}
+    .doc-qual-col i{color:var(--gold);font-size:14px;margin-top:3px;flex-shrink:0}
+    @media(max-width:900px){.doc-full,.doc-full.rev{grid-template-columns:1fr}.doc-full.rev .doc-full-photo,.doc-full.rev .doc-full-info{order:unset}.doc-full-photo{height:320px; border-right:none; border-left:none; border-bottom:1px solid var(--border);}.doc-qual-cols{grid-template-columns:1fr}}
+Our Team
+Expert Dental Surgeons
+BM&DC registered specialists dedicated to delivering world-class, painless dental care in Gazipur.
+BM&DC Registration No: 8991
+Medical Officer & Dental Surgeon
+Dr. Ashraful Islam (Apu) is the founder and chief surgeon of TOP Dental. With rigorous academic training from Dhaka University and extensive specialized clinical training in implant surgery and fixed orthodontics, he has transformed thousands of smiles across Gazipur with care and precision.
+Academic & Affiliations
+BDS – Dhaka University
+Medical Officer: Dental Surgeon
+City Medical College & Hospital, Chattogram
+Al-Hera Hospital, Natore
+Specializations & Training
+PGT (Oral & Maxillofacial Surgery)
+PGT (Conservative Dentistry & Endodontics)
+Special Trained in Implant & Fixed Orthodontics
+Book Appointment with Dr. Apu
+BM&DC Registration No: 11925
+Oral & Dental Surgeon
+Dr. Nusrat Jahan Anni is an expert dental surgeon with Dhaka University BDS training, specialized in oral surgery and rotary endodontics. Her precise, patient-focused, and gentle clinical style is highly trusted for pain-free treatments, root canals, and pediatric care.
+Academic & Professional
+Profession: Oral & Dental Surgeon
+Book Appointment with Dr. Ani
+Consult Our Specialists Today
+Get a full expert evaluation and a personalized treatment plan — designed just for you.
+Book Appointment | Top Dental
+.page-hero { background: var(--blue); padding: 80px 20px; text-align: center; color: white; }
+    .page-hero h1 { font-size: clamp(32px, 5vw, 48px); font-weight: 800; margin-bottom: 12px; font-family: var(--font); }
+    .page-hero p { font-size: 16px; opacity: 0.9; font-family: var(--font); }
+    
+    .apt-wrapper { display: grid; grid-template-columns: 1fr 420px; gap: 50px; align-items: start; margin-top: -40px; }
+    .apt-form-card { background: #fff; border-radius: 20px; padding: 40px; box-shadow: 0 24px 80px rgba(15,23,42,.15); border: 1px solid var(--border); }
+    .apt-form-card h2 { font-size: 28px; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+    .apt-form-card > p { font-size: 15px; color: var(--mist); margin-bottom: 30px; }
+    
+    .hf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .hf-field { margin-bottom: 16px; }
+    .hf-input-wrap { position: relative; }
+    .hf-input-wrap i { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--mist); }
+    .hf-input-wrap input, .hf-input-wrap select, .hf-input-wrap textarea { width: 100%; border: 1.5px solid var(--border); border-radius: 12px; font-family: var(--font); font-size: 15px; background: var(--off); transition: all .2s; }
+    .hf-input-wrap input, .hf-input-wrap select { padding: 14px 16px 14px 44px; }
+    .hf-input-wrap textarea { padding: 14px 16px; resize: vertical; min-height: 120px; }
+    .hf-input-wrap input:focus, .hf-input-wrap select:focus, .hf-input-wrap textarea:focus { outline: none; border-color: var(--blue); box-shadow: 0 0 0 4px rgba(37,99,235,0.1); background: white; }
+    .hf-input-wrap select { appearance: none; background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%2364748B%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E"); background-repeat: no-repeat; background-position: right 16px top 50%; background-size: 10px auto; }
+    
+    .btn-submit { width: 100%; padding: 16px; border-radius: 12px; background: var(--blue); color: white; border: none; font-weight: 800; font-family: var(--font); font-size: 16px; margin-top: 10px; cursor: pointer; transition: all .3s; display: flex; align-items: center; justify-content: center; gap: 8px; }
+    .btn-submit:hover { background: var(--blue-dk); transform: translateY(-2px); box-shadow: 0 10px 25px rgba(37,99,235,0.3); }
+    .btn-submit.loading { background: var(--navy); pointer-events: none; }
+    .btn-submit.loading i { animation: spin 1s linear infinite; }
+    .btn-submit.success { background: #10B981 !important; pointer-events: none; animation: pop .5s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+    @keyframes spin { 100% { transform: rotate(360deg); } }
+    @keyframes pop { 0% { transform: scale(1); } 50% { transform: scale(1.05); } 100% { transform: scale(1); } }
+
+    .info-sidebar { display: flex; flex-direction: column; gap: 24px; position: sticky; top: 100px; }
+    .call-box { background: var(--navy, #0F172A); border-radius: 20px; padding: 36px; text-align: center; color: #FFFFFF; box-shadow: 0 20px 40px rgba(15,23,42,0.2); position: relative; overflow: hidden; }
+    .call-box::before { content:''; position:absolute; top:-20px; right:-20px; width:100px; height:100px; background:rgba(255,255,255,0.05); border-radius:50%; }
+    .call-box h4 { font-size: 22px; font-weight: 800; margin-bottom: 8px; color: white; }
+    .call-box p { font-size: 15px; color: rgba(255,255,255,.8); margin-bottom: 24px; line-height: 1.5; }
+    .call-number { font-size: 28px; font-weight: 800; color: white; display: block; margin-bottom: 6px; font-family: var(--font); text-decoration: none; transition: color .2s; }
+    .call-number:hover { color: var(--cyan); }
+    
+    .info-box { background: white; border-radius: 20px; padding: 32px; border: 1px solid var(--border); box-shadow: var(--sh-sm); }
+    .info-box h4 { font-size: 18px; font-weight: 800; color: var(--navy); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+    .info-box h4 i { color: var(--blue); }
+    .info-row { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 16px; }
+    .info-row:last-child { margin-bottom: 0; }
+    .info-row i { color: var(--blue); font-size: 16px; margin-top: 3px; background: var(--blue-xs); padding: 10px; border-radius: 10px; }
+    .info-row strong { font-size: 15px; color: var(--navy); display: block; margin-bottom: 2px; font-weight: 700; }
+    .info-row p { font-size: 14.5px; color: var(--mist); margin: 0; line-height: 1.5; }
+    
+    @media(max-width:1000px){
+      .apt-wrapper { grid-template-columns: 1fr; margin-top: 20px; }
+      .hf-row { grid-template-columns: 1fr; }
+      .info-sidebar { position: static; }
+    }
+Book Your Appointment
+Fill the form below or call us directly. Our team will confirm your slot immediately.
+Request an Appointment
+All fields marked * are required. We'll call you back to confirm your exact time.
+Select Treatment *
+Select Doctor *
+Call Us Directly
+Prefer to talk? Our team is ready to assist you right now.
+Clinic Details
+Open 7 Days a Week
+4:00 PM – 9:30 PM Daily
+© 2025 Top Dental Clinic, Gazipur. All rights reserved. BM&DC Registered.
+function handleAptForm(e) {
+  e.preventDefault();
+  const form = e.target;
+  const btn = form.querySelector('.btn-submit');
+  const originalHtml = btn.innerHTML;
+  
+  btn.classList.add('loading');
+  btn.innerHTML = 'Processing...
+';
+  
+  const data = new FormData(form);
+  const fullName = (data.get('fname') || '') + ' ' + (data.get('lname') || '');
+  let combinedNotes = '';
+  if(data.get('notes')) combinedNotes += 'Additional Notes: ' + data.get('notes');
+
+  const gfd = new URLSearchParams();
+  gfd.append('entry.594877297', fullName);
+  gfd.append('entry.1032136079', data.get('phone') || '');
+  gfd.append('entry.1038614004', data.get('email') || '');
+  gfd.append('entry.2067120929', data.get('treatment') || '');
+  gfd.append('entry.829868385', data.get('date') || '');
+  gfd.append('entry.614913213', data.get('doctor') || 'Any Available Doctor');
+  gfd.append('entry.871642070', combinedNotes);
+
+  fetch('https://docs.google.com/forms/d/e/1FAIpQLSf7p9tPMNVA7xnhU3jPF3cjy4vPyQZDl_v4dIFDaCWA2UN4og/formResponse', {
+    method: 'POST', mode: 'no-cors',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: gfd
+  }).then(() => {
+    btn.classList.remove('loading');
+    btn.classList.add('success');
+    btn.innerHTML = 'Confirmed!
+';
+    setTimeout(() => { btn.innerHTML = originalHtml; btn.classList.remove('success'); form.reset(); }, 4000);
+  }).catch(() => {
+    btn.classList.remove('loading');
+    btn.innerHTML = 'Error. Call Us!
+';
+    btn.style.background = '#ef4444';
+    setTimeout(() => { btn.innerHTML = originalHtml; btn.style.background = ''; }, 4000);
+  });
+}

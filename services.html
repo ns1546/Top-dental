@@ -1,0 +1,249 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Top Dental – Gazipur</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    .svc-block{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;margin-bottom:90px}
+    .svc-block.rev{direction:rtl}
+    .svc-block.rev>*{direction:ltr}
+    .svc-block-img{border-radius:var(--r2);overflow:hidden;height:400px;position:relative;box-shadow:var(--sh-md);border:1px solid var(--border);}
+    .svc-block-img img{width:100%;height:100%;object-fit:cover}
+    .svc-block-img::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(37,99,235,.12),transparent)}
+    .svc-step{font-size:56px;font-weight:900;color:var(--blue);line-height:1;margin-bottom:8px;font-family:var(--font)}
+    .svc-block-content h2{font-family:var(--sans);font-size:36px;color:var(--navy);margin-bottom:14px;font-weight:800;letter-spacing:-0.02em;}
+    .svc-block-content p{font-size:16px;color:var(--mist);line-height:1.6;margin-bottom:24px}
+    .svc-check{display:flex;flex-direction:column;gap:16px;margin-bottom:32px}
+    .svc-check li{display:flex;align-items:flex-start;gap:12px;font-size:15px;font-weight:600;color:var(--navy)}
+    .svc-check i{color:var(--gold);margin-top:2px;flex-shrink:0;font-size:18px;}
+    @media(max-width:800px){.svc-block,.svc-block.rev{grid-template-columns:1fr;direction:ltr}.svc-block-img{height:280px}}
+  </style>
+  <style>body{opacity:0;transition:opacity .2s ease;}body.lang-loaded{opacity:1;}</style><noscript><style>body{opacity:1!important;}</style></noscript>
+</head>
+<body>
+<div class="topbar"><div class="container"><div class="tb-info"><span><i class="fa-solid fa-phone"></i> 01843-694400 / 01717-079593</span><span><i class="fa-solid fa-location-dot"></i> Shimultali Branch, Gazipur</span></div><div class="tb-right"><div class="tb-socials"><a href="https://web.facebook.com/topdentalbd" target="_blank"><i class="fa-brands fa-facebook-f"></i></a><a href="#"><i class="fa-brands fa-whatsapp"></i></a></div><span class="tb-badge">BM&DC Registered</span>
+        <div class="lang-toggle" onclick="toggleLanguage()">
+          <span class="lang-bn-btn">বাং</span> | <span class="lang-en-btn">EN</span>
+        </div></div></div></div>
+<nav class="navbar" id="navbar"><div class="container"><a href="index.html" class="nav-logo"><img src="image/logo_nobg.png" alt="Top Dental"></a><div class="nav-menu" id="navMenu"><a href="index.html" class="nav-link">Home</a><a href="services.html" class="nav-link active">Services</a><a href="doctors.html" class="nav-link">Doctors</a><a href="appointment.html" class="btn btn-primary" style="margin-left:10px;">Book Appointment &rarr;</a></div><div class="hamburger" id="hamburger"><i class="fa-solid fa-bars"></i></div></div></nav>
+
+<div class="page-hero">
+  <div class="section-tag">What We Offer</div>
+  <h1>Our Dental Treatments</h1>
+  <p>Advanced, painless dental care by BM&DC certified specialist surgeons — using world-class technology right here in Gazipur.</p>
+</div>
+
+<section class="section">
+  <div class="container">
+
+    <div class="svc-block reveal">
+      <div class="svc-block-img"><img src="image/dental_implant.png" alt="Dental Implant"></div>
+      <div class="svc-block-content">
+        <div class="svc-step">01</div>
+        <h2>Dental Implant Surgery</h2>
+        <p>The gold standard for replacing missing teeth. We use high-quality biocompatible titanium implants that integrate naturally with your jawbone — restoring full chewing function, aesthetics, and confidence for a lifetime.</p>
+        <ul class="svc-check">
+          <li><i class="fa-solid fa-circle-check"></i> Permanent biocompatible titanium implants</li>
+          <li><i class="fa-solid fa-circle-check"></i> Looks and functions exactly like natural teeth</li>
+          <li><i class="fa-solid fa-circle-check"></i> Preserves structural jawbone integrity</li>
+          <li><i class="fa-solid fa-circle-check"></i> Restores full biting and chewing capabilities</li>
+        </ul>
+        <a href="appointment.html" class="btn btn-primary">Book Consultation <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <div class="svc-block rev reveal">
+      <div class="svc-block-img"><img src="image/root_canal.png" alt="Root Canal Treatment"></div>
+      <div class="svc-block-content">
+        <div class="svc-step">02</div>
+        <h2>Rotary Root Canal Therapy</h2>
+        <p>Don't lose your natural tooth to pain and infection. Our specialist surgeons use modern rotary endodontic instruments to perform 100% painless root canal therapy — saving your tooth and eliminating infection efficiently.</p>
+        <ul class="svc-check">
+          <li><i class="fa-solid fa-circle-check"></i> 100% painless rotary instrument technique</li>
+          <li><i class="fa-solid fa-circle-check"></i> Clears deep pulp infection and prevents abscesses</li>
+          <li><i class="fa-solid fa-circle-check"></i> Safely preserves your organic tooth structure</li>
+          <li><i class="fa-solid fa-circle-check"></i> Fast recovery, often in a single appointment</li>
+        </ul>
+        <a href="appointment.html" class="btn btn-primary">Book Consultation <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <div class="svc-block reveal">
+      <div class="svc-block-img"><img src="image/composite_veneers.png" alt="Composite Veneers"></div>
+      <div class="svc-block-content">
+        <div class="svc-step">03</div>
+        <h2>Composite Veneers & Smile Makeovers</h2>
+        <p>Instantly transform the aesthetics of your smile. Custom-sculpted premium composite veneers are meticulously layered onto the front of your teeth to correct discoloration, minor misalignments, chips, and gaps with a stunningly natural result.</p>
+        <ul class="svc-check">
+          <li><i class="fa-solid fa-circle-check"></i> Ultra-thin, realistic aesthetic material</li>
+          <li><i class="fa-solid fa-circle-check"></i> Corrects deep staining, chips, and wear</li>
+          <li><i class="fa-solid fa-circle-check"></i> Minimally invasive with immediate results</li>
+          <li><i class="fa-solid fa-circle-check"></i> Completely custom shade matching</li>
+        </ul>
+        <a href="appointment.html" class="btn btn-primary">Book Consultation <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <div class="svc-block rev reveal">
+      <div class="svc-block-img"><img src="image/laser_treatment.png" alt="Dental Laser Treatment"></div>
+      <div class="svc-block-content">
+        <div class="svc-step">04</div>
+        <h2>Advanced Dental Laser Treatment</h2>
+        <p>Experience the next generation of dental care. Low-level clinical lasers allow our specialists to perform soft-tissue surgeries, cavity preparations, and sterilizations with absolute precision, zero needles, and virtually no post-operative bleeding.</p>
+        <ul class="svc-check">
+          <li><i class="fa-solid fa-circle-check"></i> Highly precise clinical laser technology</li>
+          <li><i class="fa-solid fa-circle-check"></i> Virtually needle-free and stitch-free procedures</li>
+          <li><i class="fa-solid fa-circle-check"></i> Drastically reduced healing time and bleeding</li>
+          <li><i class="fa-solid fa-circle-check"></i> Minimizes discomfort and bacterial risk</li>
+        </ul>
+        <a href="appointment.html" class="btn btn-primary">Book Consultation <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <div class="svc-block reveal">
+      <div class="svc-block-img"><img src="image/scaling_polishing.png" alt="Scaling & Polishing"></div>
+      <div class="svc-block-content">
+        <div class="svc-step">05</div>
+        <h2>Ultrasonic Scaling & Polishing</h2>
+        <p>Deep, therapeutic cleaning to maintain glowing dental hygiene. Using state-of-the-art ultrasonic scalers, we remove hard calculus, tartar, and bacterial plaque that normal brushing cannot reach, followed by active air-flow polishing for stain removal.</p>
+        <ul class="svc-check">
+          <li><i class="fa-solid fa-circle-check"></i> Advanced ultrasonic plaque and tartar removal</li>
+          <li><i class="fa-solid fa-circle-check"></i> Thorough water-spray stain polishing</li>
+          <li><i class="fa-solid fa-circle-check"></i> Prevents gingivitis and periodontal diseases</li>
+          <li><i class="fa-solid fa-circle-check"></i> Delivers ultra-fresh breath and cleaner gums</li>
+        </ul>
+        <a href="appointment.html" class="btn btn-primary">Book Consultation <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <div class="svc-block rev reveal">
+      <div class="svc-block-img"><img src="image/midline_diastema.png" alt="Midline Diastema"></div>
+      <div class="svc-block-content">
+        <div class="svc-step">06</div>
+        <h2>Midline Diastema Correction</h2>
+        <p>Correct spaces between your front teeth beautifully and quickly. We employ high-end composite bonding and smile-design principles to seamlessly close your midline diastema, creating a balanced, harmonious, and confident smile in just a single clinical session.</p>
+        <ul class="svc-check">
+          <li><i class="fa-solid fa-circle-check"></i> Seamless composite bonding gap closure</li>
+          <li><i class="fa-solid fa-circle-check"></i> Highly conservative; no healthy tooth removal</li>
+          <li><i class="fa-solid fa-circle-check"></i> Completed in a single convenient clinical visit</li>
+          <li><i class="fa-solid fa-circle-check"></i> Custom shade-blending for absolute realism</li>
+        </ul>
+        <a href="appointment.html" class="btn btn-primary">Book Consultation <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <div class="svc-block reveal">
+      <div class="svc-block-img"><img src="image/dental_braces.png" alt="Dental Braces"></div>
+      <div class="svc-block-content">
+        <div class="svc-step">07</div>
+        <h2>Orthodontic Braces & Alignment</h2>
+        <p>Achieve a perfectly straight, beautiful smile at any age. We provide precision orthodontic treatments using metal braces, ceramic braces, and modern clear aligners — ensuring maximum comfort throughout.</p>
+        <ul class="svc-check">
+          <li><i class="fa-solid fa-circle-check"></i> High-grade traditional metal fixed braces</li>
+          <li><i class="fa-solid fa-circle-check"></i> Discrete tooth-colored ceramic brackets</li>
+          <li><i class="fa-solid fa-circle-check"></i> Resolves overbites, underbites, and crowding</li>
+          <li><i class="fa-solid fa-circle-check"></i> Full orthodontic progress monitoring included</li>
+        </ul>
+        <a href="appointment.html" class="btn btn-primary">Book Consultation <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <div class="svc-block rev reveal">
+      <div class="svc-block-img"><img src="image/mother_child_care.png" alt="Mother & Child Care"></div>
+      <div class="svc-block-content">
+        <div class="svc-step">08</div>
+        <h2>Mother & Child Dental Care</h2>
+        <p>Ensuring dental health from pregnancy to childhood. Our dedicated program focuses on maternal oral health guidelines and gentle, stress-free pediatric dentistry, including fluoride treatments, pit & fissure sealants, and early developmental reviews.</p>
+        <ul class="svc-check">
+          <li><i class="fa-solid fa-circle-check"></i> Safe maternal clinical dental checkups</li>
+          <li><i class="fa-solid fa-circle-check"></i> Friendly, anxiety-free pediatric atmosphere</li>
+          <li><i class="fa-solid fa-circle-check"></i> Fluoride varnishes and molar fissure sealants</li>
+          <li><i class="fa-solid fa-circle-check"></i> Early detection of orthodontic alignment issues</li>
+        </ul>
+        <a href="appointment.html" class="btn btn-primary">Book Consultation <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <div class="svc-block reveal">
+      <div class="svc-block-img"><img src="image/wisdom_teeth.png" alt="Wisdom Teeth Removal"></div>
+      <div class="svc-block-content">
+        <div class="svc-step">09</div>
+        <h2>Surgical Wisdom Teeth Extraction</h2>
+        <p>Relieve pressure, pain, and crowding. Impacted or improperly aligned third molars are carefully removed by our expert oral surgeons using painless anesthetic protocols, sterile tools, and detailed recovery guidance.</p>
+        <ul class="svc-check">
+          <li><i class="fa-solid fa-circle-check"></i> Expert painless extraction of impacted molars</li>
+          <li><i class="fa-solid fa-circle-check"></i> Prevents damage to neighboring teeth and nerves</li>
+          <li><i class="fa-solid fa-circle-check"></i> Suture and sterile wound healing management</li>
+          <li><i class="fa-solid fa-circle-check"></i> Comprehensive post-operative checkups</li>
+        </ul>
+        <a href="appointment.html" class="btn btn-primary">Book Consultation <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <div class="svc-block rev reveal">
+      <div class="svc-block-img"><img src="image/dental_crowns.png" alt="Dental Crowns"></div>
+      <div class="svc-block-content">
+        <div class="svc-step">10</div>
+        <h2>Premium Dental Crowns & Caps</h2>
+        <p>Restore and protect heavily decayed or structurally damaged teeth. Our custom ceramic, porcelain, and zirconia crowns are fabricated to perfectly match the shape, size, and shade of your surrounding teeth, providing absolute longevity and chewing strength.</p>
+        <ul class="svc-check">
+          <li><i class="fa-solid fa-circle-check"></i> High-durability porcelain-fused and solid zirconia</li>
+          <li><i class="fa-solid fa-circle-check"></i> Restores chewing power to damaged molars</li>
+          <li><i class="fa-solid fa-circle-check"></i> Seamlessly fits your natural occlusion/bite</li>
+          <li><i class="fa-solid fa-circle-check"></i> Fully biocompatible and stain-resistant caps</li>
+        </ul>
+        <a href="appointment.html" class="btn btn-primary">Book Consultation <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <div class="svc-block reveal">
+      <div class="svc-block-img"><img src="image/clear_aligners.png" alt="Clear Aligners"></div>
+      <div class="svc-block-content">
+        <div class="svc-step">11</div>
+        <h2>Clear Aligners (Invisible Braces)</h2>
+        <p>The modern, invisible way to straighten your teeth. Clear aligners use a sequence of custom-made, transparent, medical-grade plastic trays to gently shift your teeth into position. They are completely removable for easy eating and brushing.</p>
+        <ul class="svc-check">
+          <li><i class="fa-solid fa-circle-check"></i> Virtually invisible transparent aligner trays</li>
+          <li><i class="fa-solid fa-circle-check"></i> Removable for simple eating and flossing</li>
+          <li><i class="fa-solid fa-circle-check"></i> Comfortable, smooth plastic with zero wires</li>
+          <li><i class="fa-solid fa-circle-check"></i> Fully digitized smile tracking and planning</li>
+        </ul>
+        <a href="appointment.html" class="btn btn-primary">Book Consultation <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <div class="svc-block rev reveal">
+      <div class="svc-block-img"><img src="image/general_consultation.png" alt="General Consultation"></div>
+      <div class="svc-block-content">
+        <div class="svc-step">12</div>
+        <h2>General Dental Consultation</h2>
+        <p>The cornerstone of a lifetime of healthy smiles. A comprehensive oral exam including dental diagnostics, early-stage cavity detection, gum health probing, digital X-rays, and customized preventative dental plans tailored just for you.</p>
+        <ul class="svc-check">
+          <li><i class="fa-solid fa-circle-check"></i> Complete clinical dental and gum checkups</li>
+          <li><i class="fa-solid fa-circle-check"></i> High-definition diagnostic tools</li>
+          <li><i class="fa-solid fa-circle-check"></i> Custom preventive care instructions</li>
+          <li><i class="fa-solid fa-circle-check"></i> Tailored treatment plans with full pricing transparency</li>
+        </ul>
+        <a href="appointment.html" class="btn btn-primary">Book Consultation <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="cta-strip">
+  <div class="container cta-inner">
+    <div class="cta-text"><h2>Not Sure Which Treatment You Need?</h2><p>Our specialists will evaluate and recommend the best plan — free at your first consultation.</p></div>
+    <div class="cta-btns"><a href="appointment.html" class="btn btn-primary">Book Free Consultation <i class="fa-solid fa-calendar-check"></i></a><a href="tel:01843694400" class="btn btn-ghost"><i class="fa-solid fa-phone"></i> Call Now</a></div>
+  </div>
+</section>
+
+<footer class="footer"><div class="container"><div class="footer-bottom" style="border:none;padding:0;"><p>&copy; 2025 Top Dental Clinic. All rights reserved.</p><p><a href="index.html" style="color:var(--teal-lt);">← Back to Home</a></p></div></div></footer>
+<script src="script.js"></script>
+<script src="lang.js"></script>
+  <script src="button-fx.js"></script>
+</body>
+</html>

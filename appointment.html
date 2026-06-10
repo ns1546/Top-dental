@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment | Top Dental</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    .page-hero {
+      background: var(--blue);
+      padding: 80px 20px;
+      text-align: center;
+      color: white;
+    }
+
+    .page-hero h1 {
+      font-size: clamp(32px, 5vw, 48px);
+      font-weight: 800;
+      margin-bottom: 12px;
+      font-family: var(--font);
+    }
+
+    .page-hero p {
+      font-size: 16px;
+      opacity: 0.9;
+      font-family: var(--font);
+    }
+
+    .apt-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 420px;
+      gap: 50px;
+      align-items: start;
+      margin-top: -40px;
+    }
+
+    .apt-form-card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 24px 80px rgba(15, 23, 42, .15);
+      border: 1px solid var(--border);
+    }
+
+    .apt-form-card h2 {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .apt-form-card>p {
+      font-size: 15px;
+      color: var(--mist);
+      margin-bottom: 30px;
+    }
+
+    .hf-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .hf-field {
+      margin-bottom: 16px;
+    }
+
+    .hf-input-wrap {
+      position: relative;
+    }
+
+    .hf-input-wrap i {
+      position: absolute;
+      left: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--mist);
+    }
+
+    .hf-input-wrap input,
+    .hf-input-wrap select,
+    .hf-input-wrap textarea {
+      width: 100%;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      font-family: var(--font);
+      font-size: 15px;
+      background: var(--off);
+      transition: all .2s;
+    }
+
+    .hf-input-wrap input,
+    .hf-input-wrap select {
+      padding: 14px 16px 14px 44px;
+    }
+
+    .hf-input-wrap textarea {
+      padding: 14px 16px;
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .hf-input-wrap input:focus,
+    .hf-input-wrap select:focus,
+    .hf-input-wrap textarea:focus {
+      outline: none;
+      border-color: var(--blue);
+      box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+      background: white;
+    }
+
+    .hf-input-wrap select {
+      appearance: none;
+      background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%2364748B%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+      background-repeat: no-repeat;
+      background-position: right 16px top 50%;
+      background-size: 10px auto;
+    }
+
+    .btn-submit {
+      width: 100%;
+      padding: 16px;
+      border-radius: 12px;
+      background: var(--blue);
+      color: white;
+      border: none;
+      font-weight: 800;
+      font-family: var(--font);
+      font-size: 16px;
+      margin-top: 10px;
+      cursor: pointer;
+      transition: all .3s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .btn-submit:hover {
+      background: var(--blue-dk);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+    }
+
+    .btn-submit.loading {
+      background: var(--navy);
+      pointer-events: none;
+    }
+
+    .btn-submit.loading i {
+      animation: spin 1s linear infinite;
+    }
+
+    .btn-submit.success {
+      background: #10B981 !important;
+      pointer-events: none;
+      animation: pop .5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    @keyframes spin {
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes pop {
+      0% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.05);
+      }
+
+      100% {
+        transform: scale(1);
+      }
+    }
+
+    .info-sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      position: sticky;
+      top: 100px;
+    }
+
+    .call-box {
+      background: var(--navy, #0F172A);
+      border-radius: 20px;
+      padding: 36px;
+      text-align: center;
+      color: #FFFFFF;
+      box-shadow: 0 20px 40px rgba(15, 23, 42, 0.2);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .call-box::before {
+      content: '';
+      position: absolute;
+      top: -20px;
+      right: -20px;
+      width: 100px;
+      height: 100px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 50%;
+    }
+
+    .call-box h4 {
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: white;
+    }
+
+    .call-box p {
+      font-size: 15px;
+      color: rgba(255, 255, 255, .8);
+      margin-bottom: 24px;
+      line-height: 1.5;
+    }
+
+    .call-number {
+      font-size: 28px;
+      font-weight: 800;
+      color: white;
+      display: block;
+      margin-bottom: 6px;
+      font-family: var(--font);
+      text-decoration: none;
+      transition: color .2s;
+    }
+
+    .call-number:hover {
+      color: var(--cyan);
+    }
+
+    .info-box {
+      background: white;
+      border-radius: 20px;
+      padding: 32px;
+      border: 1px solid var(--border);
+      box-shadow: var(--sh-sm);
+    }
+
+    .info-box h4 {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .info-box h4 i {
+      color: var(--blue);
+    }
+
+    .info-row {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      margin-bottom: 16px;
+    }
+
+    .info-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .info-row i {
+      color: var(--blue);
+      font-size: 16px;
+      margin-top: 3px;
+      background: var(--blue-xs);
+      padding: 10px;
+      border-radius: 10px;
+    }
+
+    .info-row strong {
+      font-size: 15px;
+      color: var(--navy);
+      display: block;
+      margin-bottom: 2px;
+      font-weight: 700;
+    }
+
+    .info-row p {
+      font-size: 14.5px;
+      color: var(--mist);
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    @media(max-width:1000px) {
+      .apt-wrapper {
+        grid-template-columns: 1fr;
+        margin-top: 20px;
+      }
+
+      .hf-row {
+        grid-template-columns: 1fr;
+      }
+
+      .info-sidebar {
+        position: static;
+      }
+    }
+  </style>
+  <script src="lang.js"></script>
+  <script src="button-fx.js"></script>
+  <style>
+    body {
+      opacity: 0;
+      transition: opacity .2s ease;
+    }
+
+    body.lang-loaded {
+      opacity: 1;
+    }
+  </style><noscript>
+    <style>
+      body {
+        opacity: 1 !important;
+      }
+    </style>
+  </noscript>
+</head>
+
+<body style="background: var(--off);">
+
+  <div class="topbar">
+    <div class="container">
+      <div class="tb-info">
+        <span><i class="fa-solid fa-phone"></i> 01843-694400 / 01717-079593</span>
+        <span><i class="fa-solid fa-location-dot"></i> Shimultali Branch, Gazipur</span>
+      </div>
+      <div class="tb-right">
+        <div class="lang-switch" onclick="toggleLanguage()">
+          <span class="lang-bn-btn active">বাং</span>
+          <span class="lang-en-btn">EN</span>
+        </div>
+        <div class="tb-socials">
+          <span class="tb-badge">BM&DC Registered</span>
+          <div class="lang-toggle" onclick="toggleLanguage()">
+            <span class="lang-bn-btn">বাং</span> | <span class="lang-en-btn">EN</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo"><img src="image/logo_nobg.png" alt="Top Dental"></a>
+      <div class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="doctors.html" class="nav-link">Doctors</a>
+        <a href="appointment.html" class="btn btn-primary active" style="margin-left:10px;">Book Appointment &rarr;</a>
+      </div>
+      <div class="hamburger" id="hamburger"><i class="fa-solid fa-bars"></i></div>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <h1>Book Your Appointment</h1>
+    <p>Fill the form below or call us directly. Our team will confirm your slot immediately.</p>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="apt-wrapper">
+        <div class="apt-form-card">
+          <h2>Request an Appointment</h2>
+          <p>All fields marked * are required. We'll call you back to confirm your exact time.</p>
+          <form onsubmit="handleAptForm(event)">
+            <div class="hf-field">
+              <div class="hf-input-wrap">
+                <i class="fa-regular fa-user"></i>
+                <input type="text" name="fname" placeholder="First Name *" required>
+              </div>
+            </div>
+            <div class="hf-field">
+              <div class="hf-input-wrap">
+                <i class="fa-regular fa-user"></i>
+                <input type="text" name="lname" placeholder="Last Name *" required>
+              </div>
+            </div>
+            <div class="hf-field">
+              <div class="hf-input-wrap">
+                <i class="fa-solid fa-phone"></i>
+                <input type="tel" name="phone" placeholder="Phone Number *" required>
+              </div>
+            </div>
+            <div class="hf-field">
+              <div class="hf-input-wrap">
+                <i class="fa-regular fa-envelope"></i>
+                <input type="email" name="email" placeholder="Email Address (Optional)">
+              </div>
+            </div>
+            <div class="hf-field">
+              <div class="hf-input-wrap">
+                <i class="fa-regular fa-calendar"></i>
+                <input type="date" name="date" required>
+              </div>
+            </div>
+            <div class="hf-field">
+              <div class="hf-input-wrap">
+                <i class="fa-solid fa-tooth"></i>
+                <select name="treatment" required>
+                  <option value="" disabled selected>Select Treatment *</option>
+                  <option value="Dental Implant">Dental Implant</option>
+                  <option value="Root Canal Treatment">Root Canal Treatment</option>
+                  <option value="Composite Veneers">Composite Veneers</option>
+                  <option value="Dental Laser Treatment">Dental Laser Treatment</option>
+                  <option value="Scaling & Polishing">Scaling & Polishing</option>
+                  <option value="Midline Diastema">Midline Diastema</option>
+                  <option value="Dental Braces">Dental Braces</option>
+                  <option value="Mother & Child Care">Mother & Child Care</option>
+                  <option value="Wisdom Teeth Removal">Wisdom Teeth Removal</option>
+                  <option value="Dental Crowns">Dental Crowns</option>
+                  <option value="Clear Aligners">Clear Aligners</option>
+                  <option value="General Consultation">General Consultation</option>
+                </select>
+              </div>
+            </div>
+            <div class="hf-field">
+              <div class="hf-input-wrap">
+                <i class="fa-solid fa-user-doctor"></i>
+                <select name="doctor" required>
+                  <option value="" disabled selected>Select Doctor *</option>
+                  <option value="Dr. S. M. Ashraful Islam (Apu)">Dr. S. M. Ashraful Islam (Apu)</option>
+                  <option value="Dr. Nusrat Jahan Anni">Dr. Nusrat Jahan Anni</option>
+                  <option value="Any one who available">Any Available Doctor</option>
+                </select>
+              </div>
+            </div>
+            <div class="hf-field">
+              <div class="hf-input-wrap">
+                <textarea name="notes" placeholder="Additional Notes or Questions..."></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn-submit">Confirm Appointment <i
+                class="fa-solid fa-arrow-right"></i></button>
+          </form>
+        </div>
+
+        <div class="info-sidebar">
+          <div class="call-box" style="background: #0F172A; color: #FFFFFF;">
+            <h4 style="color: #FFFFFF;"><i class="fa-solid fa-phone-volume"
+                style="color: #38BDF8; margin-right:8px;"></i>Call Us Directly</h4>
+            <p style="color: #CBD5E1;">Prefer to talk? Our team is ready to assist you right now.</p>
+            <a class="call-number" href="tel:01843694400" style="color: #FFFFFF;">01843-694400</a>
+            <a class="call-number" href="tel:01717079593"
+              style="font-size:22px; color: rgba(255,255,255,0.8);">01717-079593</a>
+          </div>
+
+          <div class="info-box">
+            <h4><i class="fa-solid fa-house-medical"></i> Clinic Details</h4>
+            <div class="info-row">
+              <i class="fa-solid fa-location-dot"></i>
+              <div><strong>Address</strong>
+                <p>434, Shop A/2, Habib Complex, Shimultali, Ward-24, Gazipur-1703</p>
+              </div>
+            </div>
+            <div class="info-row">
+              <i class="fa-regular fa-clock"></i>
+              <div><strong>Open Days</strong>
+                <p>Open 7 Days a Week</p>
+              </div>
+            </div>
+            <div class="info-row">
+              <i class="fa-solid fa-hourglass-half"></i>
+              <div><strong>Hours</strong>
+                <p>4:00 PM – 9:30 PM Daily</p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            style="margin-top: 24px; border-radius: 16px; overflow: hidden; border: 1px solid var(--border, #e2e8f0); box-shadow: var(--sh-sm, 0 4px 12px rgba(0,0,0,0.05));">
+            <iframe
+              src="https://maps.google.com/maps?q=24.0303487,90.4154014&hl=en&z=18&output=embed"
+              width="100%" height="250" style="border:0; display: block;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <a href="https://www.google.com/maps/place/TOP+DENTAL/@24.0303714,90.4154454,20.53z/data=!4m14!1m7!3m6!1s0x3755db0e991aeb29:0xb41f793e1978fc1c!2sDr.OPU'S+TOP+DENTAL!8m2!3d24.0303487!4d90.4154014!16s%2Fg%2F11h_cbqyjh!3m5!1s0x3755dbdfcaf82167:0x5e4d9f1da033b14f!8m2!3d24.0304615!4d90.4154449!16s%2Fg%2F11z755j_tf!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDYwMy4xIKXMDSoASAFQAw%3D%3D" target="_blank"
+              style="display: block; background: #f8fafc; text-align: center; padding: 12px; font-weight: 600; color: var(--navy, #0f172a); text-decoration: none; border-top: 1px solid var(--border, #e2e8f0); transition: background 0.2s;">
+              <i class="fa-solid fa-map-location-dot" style="color: var(--blue, #2563eb); margin-right: 6px;"></i> Get
+              Directions on Google Maps
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"
+    style="margin-top: 80px; background: white; padding: 24px 0; border-top: 1px solid var(--border);">
+    <div class="container text-center">
+      <p style="color: var(--mist); font-family: var(--font); font-size: 14px;">© 2025 Top Dental Clinic, Gazipur. All
+        rights reserved. BM&DC Registered.</p>
+      <p
+        style="color: var(--mist); font-family: var(--font); font-size: 13.5px; margin-top: 8px; padding-bottom: 120px; position: relative; z-index: 999999;">
+        Developed by <a href="https://www.facebook.com/EvoRiseSolutions"
+          style="color: var(--blue, #2563eb); text-decoration: none; font-weight: 700; pointer-events: all; display: inline-block;"
+          onclick="window.location.href='https://www.facebook.com/EvoRiseSolutions';">EvoRise Solutions</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    function handleAptForm(e) {
+      e.preventDefault();
+      const form = e.target;
+      const btn = form.querySelector('.btn-submit');
+      const originalHtml = btn.innerHTML;
+
+      btn.classList.add('loading');
+      btn.innerHTML = 'Processing... <i class="fa-solid fa-spinner"></i>';
+
+      const data = new FormData(form);
+      const fullName = (data.get('fname') || '') + ' ' + (data.get('lname') || '');
+      let combinedNotes = '(Detailed Appointment)';
+      if (data.get('notes')) combinedNotes = 'Additional Notes: ' + data.get('notes');
+
+      const gfd = new URLSearchParams();
+      gfd.append('entry.594877297', fullName);
+      gfd.append('entry.1032136079', data.get('phone') || '');
+      gfd.append('entry.1038614004', data.get('email') || '');
+      gfd.append('entry.2067120929', data.get('treatment') || '');
+      gfd.append('entry.829868385', data.get('date') || '');
+      gfd.append('entry.614913213', data.get('doctor') || 'Any one who available');
+      gfd.append('entry.871642070', combinedNotes);
+
+      fetch('https://docs.google.com/forms/d/e/1FAIpQLSf7p9tPMNVA7xnhU3jPF3cjy4vPyQZDl_v4dIFDaCWA2UN4og/formResponse', {
+        method: 'POST', mode: 'no-cors',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: gfd
+      }).then(() => {
+        btn.classList.remove('loading');
+        btn.classList.add('success');
+        btn.innerHTML = 'Confirmed! <i class="fa-solid fa-check"></i>';
+        setTimeout(() => { btn.innerHTML = originalHtml; btn.classList.remove('success'); form.reset(); }, 4000);
+      }).catch(() => {
+        btn.classList.remove('loading');
+        btn.innerHTML = 'Error. Call Us! <i class="fa-solid fa-xmark"></i>';
+        btn.style.background = '#ef4444';
+        setTimeout(() => { btn.innerHTML = originalHtml; btn.style.background = ''; }, 4000);
+      });
+    }
+  </script>
+</body>
+
+</html>

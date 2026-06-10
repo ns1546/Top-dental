@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Doctors | Top Dental – Gazipur</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    .doc-full{display:grid;grid-template-columns:380px 1fr;gap:0;border-radius:var(--r2);overflow:hidden;border:1px solid var(--border);background:#fff;margin-bottom:48px;transition:all .35s var(--ease); box-shadow:var(--sh-md);}
+    .doc-full:hover{box-shadow:var(--sh-lg);transform:translateY(-4px); border-color:var(--border-dk);}
+    .doc-full.rev{grid-template-columns:1fr 380px}
+    .doc-full.rev .doc-full-photo{order:2; border-left:1px solid var(--border); border-right:none;}
+    .doc-full.rev .doc-full-info{order:1}
+    .doc-full-photo{overflow:hidden; background: white; border-right:1px solid var(--border); display: flex; align-items: center; justify-content: center;}
+    .doc-full-photo img{width:100%;height:100%;object-fit:contain;object-position:center;transition:transform .5s var(--ease);}
+    .doc-full:hover .doc-full-photo img{transform:scale(1.04)}
+    .doc-full-info{padding:50px;display:flex;flex-direction:column}
+    .doc-full-reg{display:inline-flex;align-items:center;gap:7px;background:rgba(37,99,235,.1);color:var(--gold);font-size:12px;font-weight:700;padding:6px 14px;border-radius:8px;margin-bottom:16px;align-self:flex-start;letter-spacing:.04em}
+    .doc-bar{width:50px;height:4px;background:var(--gold);border-radius:4px;margin-bottom:20px}
+    .doc-full-name{font-family:var(--sans);font-size:36px;color:var(--navy);margin-bottom:6px;font-weight:800;letter-spacing:-0.02em;}
+    .doc-full-bn{font-size:16px;color:var(--mist);margin-bottom:12px; font-weight: 500;}
+    .doc-full-role{font-size:15px;font-weight:700;color:var(--gold);margin-bottom:8px;display:flex;align-items:center;gap:8px}
+    .doc-full-desc{font-size:16px;color:var(--mist);line-height:1.6;margin-bottom:32px}
+    .doc-qual-cols{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:32px}
+    .doc-qual-col h5{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--navy);margin-bottom:16px}
+    .doc-qual-col ul{display:flex;flex-direction:column;gap:12px}
+    .doc-qual-col li{display:flex;align-items:flex-start;gap:10px;font-size:15px;color:var(--navy);font-weight:500;}
+    .doc-qual-col i{color:var(--gold);font-size:14px;margin-top:3px;flex-shrink:0}
+    @media(max-width:900px){.doc-full,.doc-full.rev{grid-template-columns:1fr}.doc-full.rev .doc-full-photo,.doc-full.rev .doc-full-info{order:unset}.doc-full-photo{height:320px; border-right:none; border-left:none; border-bottom:1px solid var(--border);}.doc-qual-cols{grid-template-columns:1fr}}
+  </style>
+  <style>body{opacity:0;transition:opacity .2s ease;}body.lang-loaded{opacity:1;}</style><noscript><style>body{opacity:1!important;}</style></noscript>
+</head>
+<body>
+<div class="topbar"><div class="container"><div class="tb-info"><span><i class="fa-solid fa-phone"></i> 01843-694400 / 01717-079593</span><span><i class="fa-solid fa-location-dot"></i> Shimultali Branch, Gazipur</span></div><div class="tb-right"><div class="tb-socials"><a href="https://web.facebook.com/topdentalbd" target="_blank"><i class="fa-brands fa-facebook-f"></i></a><a href="#"><i class="fa-brands fa-whatsapp"></i></a></div><span class="tb-badge">BM&DC Registered</span>
+        <div class="lang-toggle" onclick="toggleLanguage()">
+          <span class="lang-bn-btn">বাং</span> | <span class="lang-en-btn">EN</span>
+        </div></div></div></div>
+<nav class="navbar" id="navbar"><div class="container"><a href="index.html" class="nav-logo"><img src="image/logo_nobg.png" alt="Top Dental"></a><div class="nav-menu" id="navMenu"><a href="index.html" class="nav-link">Home</a><a href="services.html" class="nav-link">Services</a><a href="doctors.html" class="nav-link active">Doctors</a><a href="appointment.html" class="btn btn-primary" style="margin-left:10px;">Book Appointment &rarr;</a></div><div class="hamburger" id="hamburger"><i class="fa-solid fa-bars"></i></div></div></nav>
+
+<div class="page-hero">
+  <div class="section-tag">Our Team</div>
+  <h1>Expert Dental Surgeons</h1>
+  <p>BM&DC registered specialists dedicated to delivering world-class, painless dental care in Gazipur.</p>
+</div>
+
+<section class="section section-grey">
+  <div class="container">
+
+    <div class="doc-full reveal-left">
+      <div class="doc-full-photo">
+        <img src="image/WhatsApp Image 2026-05-13 at 10.27.05 AM.jpeg" alt="Dr. S. M. Ashraful Islam (Apu)">
+      </div>
+      <div class="doc-full-info">
+        <span class="doc-full-reg"><i class="fa-solid fa-certificate"></i> BM&DC Registration No: 8991</span>
+        <div class="doc-bar"></div>
+        <h2 class="doc-full-name">Dr. S. M. Ashraful Islam (Apu)</h2>
+        <p class="doc-full-role"><i class="fa-solid fa-user-doctor"></i> Medical Officer & Dental Surgeon</p>
+        <p class="doc-full-desc">Dr. Ashraful Islam (Apu) is the founder and chief surgeon of TOP Dental. With rigorous academic training from Dhaka University and extensive specialized clinical training in implant surgery and fixed orthodontics, he has transformed thousands of smiles across Gazipur with care and precision.</p>
+        <div class="doc-qual-cols">
+          <div class="doc-qual-col">
+            <h5>Academic & Affiliations</h5>
+            <ul>
+              <li><i class="fa-solid fa-graduation-cap"></i> BDS – Dhaka University</li>
+              <li><i class="fa-solid fa-hospital"></i> Medical Officer: Dental Surgeon</li>
+              <li><i class="fa-solid fa-hospital-user"></i> City Medical College & Hospital, Gazipur</li>
+              <li><i class="fa-solid fa-hospital-user"></i> Al-Hera Hospital, Mauna</li>
+            </ul>
+          </div>
+          <div class="doc-qual-col">
+            <h5>Specializations & Training</h5>
+            <ul>
+              <li><i class="fa-solid fa-scroll"></i> PGT (Oral & Maxillofacial Surgery)</li>
+              <li><i class="fa-solid fa-scroll"></i> PGT (Conservative Dentistry & Endodontics)</li>
+              <li><i class="fa-solid fa-star"></i> Special Trained in Implant & Fixed Orthodontics</li>
+            </ul>
+          </div>
+        </div>
+        <a href="appointment.html" class="btn btn-primary" style="align-self:flex-start;">Book Appointment with Dr. Apu <i class="fa-solid fa-calendar-check"></i></a>
+      </div>
+    </div>
+
+    <div class="doc-full rev reveal-right">
+      <div class="doc-full-photo">
+        <img src="image/WhatsApp Image 2026-05-13 at 10.27.5 AM.jpeg" alt="Dr. Nusrat Jahan Anni">
+      </div>
+      <div class="doc-full-info">
+        <span class="doc-full-reg"><i class="fa-solid fa-certificate"></i> BM&DC Registration No: 11925</span>
+        <div class="doc-bar"></div>
+        <h2 class="doc-full-name">Dr. Nusrat Jahan Anni</h2>
+        <p class="doc-full-role"><i class="fa-solid fa-user-doctor"></i> Oral & Dental Surgeon</p>
+        <p class="doc-full-desc">Dr. Nusrat Jahan Anni is an expert dental surgeon with Dhaka University BDS training, specialized in oral surgery and rotary endodontics. Her precise, patient-focused, and gentle clinical style is highly trusted for pain-free treatments, root canals, and pediatric care.</p>
+        <div class="doc-qual-cols">
+          <div class="doc-qual-col">
+            <h5>Academic & Professional</h5>
+            <ul>
+              <li><i class="fa-solid fa-graduation-cap"></i> BDS – Dhaka University</li>
+              <li><i class="fa-solid fa-user-tie"></i> Profession: Oral & Dental Surgeon</li>
+            </ul>
+          </div>
+          <div class="doc-qual-col">
+            <h5>Specializations & Training</h5>
+            <ul>
+              <li><i class="fa-solid fa-scroll"></i> PGT (Oral & Maxillofacial Surgery)</li>
+              <li><i class="fa-solid fa-star"></i> Special Trained in Rotary Endodontics</li>
+            </ul>
+          </div>
+        </div>
+        <a href="appointment.html" class="btn btn-primary" style="align-self:flex-start;">Book Appointment with Dr. Ani <i class="fa-solid fa-calendar-check"></i></a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="cta-strip">
+  <div class="container cta-inner">
+    <div class="cta-text"><h2>Consult Our Specialists Today</h2><p>Get a full expert evaluation and a personalized treatment plan — designed just for you.</p></div>
+    <div class="cta-btns"><a href="appointment.html" class="btn btn-primary">Book Appointment <i class="fa-solid fa-calendar-check"></i></a><a href="tel:01843694400" class="btn btn-ghost"><i class="fa-solid fa-phone"></i> 01843-694400</a></div>
+  </div>
+</section>
+
+<footer class="footer"><div class="container"><div class="footer-bottom" style="border:none;padding:0;"><p>&copy; 2025 Top Dental Clinic. All rights reserved.</p><p><a href="index.html" style="color:var(--teal-lt);">← Back to Home</a></p></div></div></footer>
+<script src="script.js"></script>
+<script src="lang.js"></script>
+  <script src="button-fx.js"></script>
+</body>
+</html>

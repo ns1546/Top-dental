@@ -1,0 +1,1588 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top Dental- Cosmetic Dentistry, Implants & Orthodontics | Gazipur</title>
+  <meta name="description"
+    content="Dr. Apu's Top Dental is Gazipur's most trusted specialist dental clinic. BM&DC registered surgeons. Dental implants, root canal, braces & cosmetic dentistry.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      opacity: 0;
+      transition: opacity .2s ease;
+    }
+
+    body.lang-loaded {
+      opacity: 1;
+    }
+
+    .hero {
+      position: relative;
+      background: linear-gradient(135deg, #003d4f 0%, #005f73 25%, #0a9396 50%, #1a6b8a 75%, #023e8a 100%);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      padding-bottom: 0;
+    }
+
+    .hero-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(60px);
+      pointer-events: none;
+      animation: orbFloat 8s ease-in-out infinite
+    }
+
+    .hero-orb-1 {
+      width: 500px;
+      height: 500px;
+      background: rgba(10, 147, 150, .35);
+      top: -100px;
+      left: -100px
+    }
+
+    .hero-orb-2 {
+      width: 400px;
+      height: 400px;
+      background: rgba(0, 180, 216, .25);
+      bottom: -50px;
+      right: 20%;
+      animation-delay: 3s
+    }
+
+    .hero-orb-3 {
+      width: 300px;
+      height: 300px;
+      background: rgba(255, 111, 0, .15);
+      top: 30%;
+      right: -80px;
+      animation-delay: 5s
+    }
+
+    @keyframes orbFloat {
+
+      0%,
+      100% {
+        transform: translate(0, 0) scale(1)
+      }
+
+      33% {
+        transform: translate(30px, -30px) scale(1.05)
+      }
+
+      66% {
+        transform: translate(-20px, 20px) scale(.95)
+      }
+    }
+
+    #heroCanvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: .4;
+      pointer-events: none
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .55fr .85fr;
+      align-items: center;
+      gap: 0;
+      padding: 90px 0 0;
+      position: relative;
+      z-index: 2
+    }
+
+    .hero-left {
+      padding-bottom: 50px;
+      padding-right: 10px
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1.5px solid rgba(255, 255, 255, .4);
+      background: rgba(255, 255, 255, .08);
+      backdrop-filter: blur(10px);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 7px 18px;
+      border-radius: 50px;
+      margin-bottom: 24px;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      animation: fadeUp .8s ease both
+    }
+
+    .hero-h1 {
+      font-size: clamp(40px, 4.8vw, 72px);
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.05;
+      margin-bottom: 20px;
+      font-family: var(--font);
+      letter-spacing: -0.03em;
+      animation: fadeUp .9s ease .1s both
+    }
+
+    .hero-h1 .aword {
+      position: relative;
+      display: inline-block;
+      color: #FFD60A;
+      text-shadow: 0 0 40px rgba(255, 214, 10, .4)
+    }
+
+    .hero-h1 .aword::after {
+      content: '';
+      position: absolute;
+      bottom: 4px;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: #FFD60A;
+      border-radius: 2px;
+      transform: scaleX(0);
+      transform-origin: left;
+      animation: ulIn 1s ease .8s both
+    }
+
+    @keyframes ulIn {
+      to {
+        transform: scaleX(1)
+      }
+    }
+
+    .hero-p {
+      font-size: 16px;
+      color: rgba(255, 255, 255, .82);
+      line-height: 1.8;
+      margin-bottom: 36px;
+      max-width: 400px;
+      animation: fadeUp .9s ease .2s both
+    }
+
+    .hero-cta-row {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 48px;
+      animation: fadeUp .9s ease .3s both
+    }
+
+    .hero-review {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      animation: fadeUp .9s ease .4s both
+    }
+
+    .hero-avatars {
+      display: flex
+    }
+
+    .hero-avatars img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 2.5px solid rgba(255, 255, 255, .8);
+      object-fit: contain;
+      margin-left: -10px
+    }
+
+    .hero-avatars img:first-child {
+      margin-left: 0
+    }
+
+    .hero-cnt {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, .2);
+      backdrop-filter: blur(6px);
+      border: 2px solid rgba(255, 255, 255, .5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      font-weight: 800;
+      color: #fff;
+      margin-left: -10px
+    }
+
+    .hero-review-text .stars {
+      color: #FFD60A;
+      font-size: 12px;
+      display: flex;
+      gap: 2px;
+      margin-bottom: 3px
+    }
+
+    .hero-review-text strong {
+      display: block;
+      font-size: 14px;
+      font-weight: 800;
+      color: #fff
+    }
+
+    .hero-review-text span {
+      font-size: 12px;
+      color: rgba(255, 255, 255, .7)
+    }
+
+    .hero-sep {
+      width: 1px;
+      height: 36px;
+      background: rgba(255, 255, 255, .25)
+    }
+
+    .hero-stat strong {
+      display: block;
+      font-size: 22px;
+      font-weight: 900;
+      color: #FFD60A;
+      line-height: 1;
+      text-align: center
+    }
+
+    .hero-stat span {
+      font-size: 11px;
+      color: rgba(255, 255, 255, .7);
+      text-transform: uppercase;
+      letter-spacing: .06em
+    }
+
+    .hero-center {
+      position: relative;
+      align-self: flex-end;
+      display: flex;
+      justify-content: center
+    }
+
+    .hero-photo-frame {
+      position: relative;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end
+    }
+
+    .hero-ring {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 340px;
+      height: 340px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 255, 255, .12) 0%, transparent 70%);
+      border: 2px solid rgba(255, 255, 255, .12);
+      animation: ringPulse 3s ease-in-out infinite
+    }
+
+    .hero-ring-2 {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, .08);
+      animation: ringPulse 3s ease-in-out infinite .5s
+    }
+
+    @keyframes ringPulse {
+
+      0%,
+      100% {
+        transform: translateX(-50%) scale(1);
+        opacity: 1
+      }
+
+      50% {
+        transform: translateX(-50%) scale(1.06);
+        opacity: .6
+      }
+    }
+
+    .hero-photo {
+      height: 620px;
+      position: relative;
+      z-index: 1
+    }
+
+    .hero-photo img {
+      height: 100%;
+      width: auto;
+      object-fit: contain;
+      object-position: bottom center;
+      filter: drop-shadow(0 30px 60px rgba(0, 0, 0, .35));
+      animation: heroIn 1.2s ease .2s both
+    }
+
+    @keyframes heroIn {
+      from {
+        opacity: 0;
+        transform: translateY(40px)
+      }
+
+      to {
+        opacity: 1;
+        transform: none
+      }
+    }
+
+    .hero-badge {
+      position: absolute;
+      background: rgba(255, 255, 255, .14);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, .25);
+      border-radius: 16px;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, .2);
+      z-index: 3
+    }
+
+    .hero-badge-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+      animation: floatBadge 4s ease-in-out infinite
+    }
+
+    .hero-badge-text strong {
+      display: block;
+      font-size: 14px;
+      font-weight: 800;
+      color: #fff
+    }
+
+    .hero-badge-text span {
+      font-size: 12px;
+      color: rgba(255, 255, 255, .75)
+    }
+
+    .badge-sterile {
+      top: 60px;
+      left: -50px
+    }
+
+    .badge-sterile .hero-badge-icon {
+      background: rgba(74, 222, 128, .2);
+      color: #4ade80;
+      animation-delay: 0s
+    }
+
+    .badge-cert {
+      bottom: 120px;
+      left: -40px
+    }
+
+    .badge-cert .hero-badge-icon {
+      background: rgba(255, 214, 10, .2);
+      color: #FFD60A;
+      animation-delay: 2s
+    }
+
+    .badge-top {
+      top: 40%;
+      right: -40px
+    }
+
+    .badge-top .hero-badge-icon {
+      background: rgba(255, 111, 0, .2);
+      color: #FF6F00;
+      animation-delay: 1s
+    }
+
+    @keyframes floatBadge {
+
+      0%,
+      100% {
+        transform: translateY(0)
+      }
+
+      50% {
+        transform: translateY(-10px)
+      }
+    }
+
+    .hero-form-wrap {
+      align-self: start;
+      padding-top: 24px;
+      padding-left: 24px;
+      animation: fadeLeft 1s ease .2s both
+    }
+
+    @keyframes fadeLeft {
+      from {
+        opacity: 0;
+        transform: translateX(30px)
+      }
+
+      to {
+        opacity: 1;
+        transform: none
+      }
+    }
+
+    .hero-form-card {
+      background: #ffffff;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 24px 80px rgba(15, 23, 42, .15);
+      border: 1px solid rgba(0, 0, 0, 0.05);
+    }
+
+    .hero-form-head {
+      background: var(--blue);
+      padding: 24px 28px;
+      text-align: center;
+    }
+
+    .hero-form-head h3 {
+      font-size: 20px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+
+    .hero-form-head p {
+      font-size: 13.5px;
+      color: rgba(255, 255, 255, .9);
+    }
+
+    .hero-form-body {
+      padding: 28px 28px;
+    }
+
+    .hf-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+
+    .hf-field {
+      margin-bottom: 14px;
+    }
+
+    .hf-input-wrap {
+      position: relative;
+    }
+
+    .hf-input-wrap i {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--mist);
+      font-size: 14px;
+      pointer-events: none;
+    }
+
+    .hf-input-wrap input,
+    .hf-input-wrap select {
+      width: 100%;
+      padding: 13px 14px 13px 40px;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      font-family: var(--font);
+      font-size: 14px;
+      color: var(--navy);
+      background: var(--off);
+      transition: all .2s;
+    }
+
+    .hf-input-wrap select {
+      appearance: none;
+      -webkit-appearance: none;
+      background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%2364748B%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+      background-repeat: no-repeat;
+      background-position: right 14px top 50%;
+      background-size: 10px auto;
+    }
+
+    .hf-input-wrap input:focus,
+    .hf-input-wrap select:focus {
+      outline: none;
+      border-color: var(--blue);
+      box-shadow: 0 0 0 4px rgba(37, 99, 235, .12);
+      background: #fff;
+    }
+
+    .hf-btn {
+      width: 100%;
+      padding: 15px;
+      font-size: 15px;
+      font-weight: 800;
+      border-radius: 12px;
+      background: var(--blue);
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      font-family: var(--font);
+      transition: all .3s;
+      margin-top: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .hf-btn:hover {
+      background: var(--blue-dk);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(37, 99, 235, .35);
+    }
+
+    .hf-btn.loading {
+      background: var(--navy);
+      pointer-events: none;
+    }
+
+    .hf-btn.loading i {
+      animation: spin 1s linear infinite;
+    }
+
+    .hf-btn.success {
+      background: #10B981 !important;
+      pointer-events: none;
+      animation: pop .5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    @keyframes spin {
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes pop {
+      0% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.08);
+      }
+
+      100% {
+        transform: scale(1);
+      }
+    }
+
+    .hero-tooth-bg {
+      position: absolute;
+      right: -40px;
+      top: 50%;
+      transform: translateY(-50%);
+      opacity: .04;
+      pointer-events: none;
+      width: 600px;
+      z-index: 1
+    }
+
+    .tooth-frame-wrap {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      height: 580px
+    }
+
+    .tooth-glow-svg {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      filter: drop-shadow(0 0 24px rgba(255, 255, 255, .22)) drop-shadow(0 0 60px rgba(0, 180, 216, .35));
+      z-index: 0;
+      pointer-events: none
+    }
+
+    .tooth-img-clip {
+      clip-path: path('M 0,150 Q 0,0 150,0 Q 300,0 300,150 L 300,420 Q 300,460 260,460 L 40,460 Q 0,460 0,420 Z');
+      width: 300px;
+      height: 460px;
+      position: relative;
+      z-index: 1;
+      overflow: hidden;
+      animation: heroIn 1.2s ease .2s both
+    }
+
+    .tooth-img-clip img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center 5%
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(28px)
+      }
+
+      to {
+        opacity: 1;
+        transform: none
+      }
+    }
+
+    .hero-wave {
+      display: block;
+      width: 100%;
+      overflow: hidden;
+      line-height: 0;
+      margin-top: 40px;
+      position: relative;
+      z-index: 2
+    }
+
+    .hero-wave svg {
+      display: block;
+      width: 100%
+    }
+
+    @media(max-width:1200px) {
+      .hero-grid { grid-template-columns: 1fr 280px 360px; }
+    }
+
+    @media(max-width:950px) {
+      .hero-grid { 
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto;
+        gap: clamp(12px, 3vw, 32px); 
+        padding: clamp(40px, 7vw, 80px) 0 0; 
+      }
+      .hero-left { grid-column: 1; grid-row: 1; padding-bottom: 20px; }
+      .hero-center { grid-column: 2; grid-row: 1; display: flex !important; justify-content: center; align-items: flex-end; }
+      .hero-form-wrap { grid-column: 1 / -1; grid-row: 2; padding-left: 0; padding-top: 24px; }
+    }
+
+    /* ── MOBILE HERO: Premium fluid 2-section layout ─────── */
+    @media(max-width:680px) {
+      .hero {
+        min-height: auto;
+        padding-bottom: 0;
+      }
+
+      /* 60% text | 40% image */
+      .hero-grid {
+        grid-template-columns: 55% 45%;
+        grid-template-rows: auto auto;
+        gap: 0;
+        padding: 24px 0 0;
+        align-items: stretch;
+      }
+
+      /* LEFT: text column */
+      .hero-left {
+        grid-column: 1;
+        grid-row: 1;
+        padding: 0 12px 20px 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        text-align: left;
+      }
+      .hero-pill {
+        font-size: 10px;
+        padding: 4px 10px;
+        margin-bottom: 10px;
+        letter-spacing: 0.04em;
+      }
+      .hero-h1 {
+        font-size: clamp(20px, 5.5vw, 32px) !important;
+        line-height: 1.15;
+        margin-bottom: 10px;
+        letter-spacing: -0.01em;
+      }
+      .hero-h1 .aword::after {
+        bottom: 1px;
+        height: 2.5px;
+        background: #FFD60A;
+      }
+      .hero-h1 .aword {
+        text-shadow: 0 0 12px rgba(255, 214, 10, .25);
+      }
+      .hero-p {
+        font-size: clamp(12px, 3vw, 14px);
+        line-height: 1.5;
+        margin-bottom: 16px;
+        max-width: 100%;
+        color: rgba(255,255,255,0.85);
+      }
+
+      /* CTA row */
+      .hero-cta-row {
+        flex-direction: row;
+        gap: 6px;
+        margin-bottom: 16px;
+        flex-wrap: nowrap;
+        width: 100%;
+      }
+      .hero-cta-row .btn {
+        flex: 1;
+        font-size: clamp(10.5px, 2.5vw, 12px);
+        padding: 9px 6px;
+        justify-content: center;
+        text-align: center;
+        white-space: nowrap;
+        border-radius: 8px;
+      }
+
+      /* Social proof strip */
+      .hero-review {
+        gap: 6px;
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        width: 100%;
+        background: rgba(255,255,255,0.08);
+        padding: 8px;
+        border-radius: 10px;
+        border: 1px solid rgba(255,255,255,0.12);
+        align-items: center;
+      }
+      .hero-avatars img { width: 22px; height: 22px; border-width: 1.5px; margin-left: -6px; }
+      .hero-cnt { width: 22px; height: 22px; font-size: 8px; border-width: 1.5px; margin-left: -6px; }
+      .hero-review-text { display: none; }
+      .hero-sep { display: none; }
+      .hero-stat { flex-direction: column; align-items: flex-start; margin-left: 4px; }
+      .hero-stat strong { font-size: 13px; line-height: 1; }
+      .hero-stat span { font-size: 9px; }
+
+      /* RIGHT: image column — fluid scaling */
+      .hero-center {
+        grid-column: 2;
+        grid-row: 1;
+        display: flex !important;
+        justify-content: center;
+        align-items: flex-end;
+        width: 100%;
+        height: auto;
+        position: relative;
+        margin: 0;
+        padding-bottom: 0;
+      }
+      .tooth-frame-wrap {
+        position: relative;
+        width: 100%;
+        max-width: 180px;
+        height: auto;
+        aspect-ratio: 0.65;
+        transform: none;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+      }
+      .tooth-glow-svg {
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 110%;
+        height: 100%;
+        opacity: 0.45;
+      }
+      .tooth-img-clip {
+        width: 90%;
+        height: 100%;
+        position: relative;
+        z-index: 1;
+        overflow: hidden;
+        border-radius: 35px 35px 20px 20px;
+        clip-path: none;
+        box-shadow: 0 0 25px rgba(0, 180, 216, 0.25), 0 0 0 2px rgba(255,255,255,0.2);
+      }
+      .tooth-img-clip img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center top;
+      }
+
+      /* FORM: full-width bottom sheet */
+      .hero-form-wrap {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        padding: 0;
+        margin: 16px 0 0;
+        width: 100%;
+        border-radius: 0;
+        overflow: hidden;
+        box-shadow: none;
+        background: transparent;
+      }
+      .hero-form-card {
+        border-radius: 20px 20px 0 0;
+        box-shadow: 0 -10px 40px rgba(0,0,0,0.3);
+        overflow: hidden;
+        margin: 0;
+      }
+      .hero-form-head {
+        background: linear-gradient(135deg, #1d4ed8, #2563eb);
+        padding: 16px 20px 12px;
+        text-align: center;
+        border-bottom: 1px solid rgba(255,255,255,0.15);
+      }
+      .hero-form-head h3 {
+        font-size: 16px;
+        font-weight: 800;
+        color: #fff;
+        margin-bottom: 2px;
+      }
+      .hero-form-head p {
+        font-size: 12px;
+        color: rgba(255,255,255,0.88);
+      }
+      .hero-form-body {
+        padding: 16px;
+        background: #fff;
+      }
+      .hf-field { margin-bottom: 9px; text-align: left; }
+      .hf-input-wrap input,
+      .hf-input-wrap select {
+        padding: 10px 10px 10px 36px;
+        font-size: 13.5px;
+        border-radius: 9px;
+        background: #f8fafc;
+        border: 1.5px solid #e2e8f0;
+        height: 44px;
+        color: #0f172a;
+      }
+      .hf-input-wrap i { left: 12px; font-size: 13px; color: #64748b; }
+      .hf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+      .hf-btn {
+        padding: 12px;
+        font-size: 14px;
+        border-radius: 9px;
+        margin-top: 4px;
+        height: 46px;
+        background: linear-gradient(135deg, #1d4ed8, #2563eb);
+      }
+      .hero-wave { margin-top: 0 !important; display: none; }
+    }
+
+    @media(max-width:400px) {
+      .hero-h1 { font-size: clamp(18px, 6vw, 24px) !important; }
+      .hero-p { font-size: 11px; margin-bottom: 12px; }
+      .hero-cta-row .btn { font-size: 10px; padding: 8px 4px; }
+      .hero-pill { display: none; }
+      .tooth-frame-wrap { max-width: 150px; }
+    }
+  </style>
+  <noscript>
+    <style>body { opacity: 1; }</style>
+  </noscript>
+</head>
+
+<body>
+
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <div class="container">
+      <div class="tb-info">
+        <span><i class="fa-solid fa-phone"></i> 01843-694400 / 01717-079593</span>
+        <span><i class="fa-solid fa-location-dot"></i> Shimultali Branch, Gazipur</span>
+        <span><i class="fa-regular fa-clock"></i> Open Daily: 4:00 PM - 9:30 PM</span>
+      </div>
+      <div class="tb-right">
+        <div class="lang-switch" onclick="toggleLanguage()">
+          <span class="lang-bn-btn active">বাং</span>
+          <span class="lang-en-btn">EN</span>
+        </div>
+        <div class="tb-socials">
+          <a href="https://web.facebook.com/topdentalbd" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+        <span class="tb-badge">BM&DC Registered</span>
+        <div class="lang-toggle" onclick="toggleLanguage()">
+          <span class="lang-bn-btn">বাং</span> | <span class="lang-en-btn">EN</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo"><img src="image/logo_nobg.png" alt="Top Dental Logo"></a>
+      <div class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="doctors.html" class="nav-link">Doctors</a>
+        <a href="appointment.html" class="btn btn-primary" style="margin-left:10px;">Book Appointment &rarr;</a>
+      </div>
+      <div class="hamburger" id="hamburger"><i class="fa-solid fa-bars"></i></div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  
+
+  <section class="hero">
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-orb hero-orb-3"></div>
+    <canvas id="heroCanvas"></canvas>
+    <svg class="hero-tooth-bg" viewBox="0 0 200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path
+        d="M100 10 C60 10 20 40 20 80 C20 110 30 130 40 155 C50 180 55 220 70 225 C80 228 85 210 95 200 C100 195 105 195 110 200 C120 210 125 228 135 225 C150 220 155 180 165 155 C175 130 185 110 185 80 C185 40 140 10 100 10Z"
+        fill="white" />
+    </svg>
+
+    <div class="container">
+      <div class="hero-grid">
+        <!-- LEFT -->
+        <div class="hero-left">
+          <div class="hero-pill"><i class="fa-solid fa-circle-check" style="color:#4ade80;font-size:10px"></i> Gazipur's
+            Most Trusted Dental Clinic</div>
+          <h1 class="hero-h1">
+            <span data-en="More Than" data-bn="সাত বছরেরও">সাত বছরেরও</span><br>
+            <span class="aword" data-en="7 Years" data-bn="বেশি সময়">বেশি সময়</span><br>
+            <span data-en="of Excellence" data-bn="উৎকর্ষতায়">উৎকর্ষতায়</span>
+          </h1>
+          <p class="hero-p">Our specialist surgeons handle the most complex dental cases with sophisticated technology,
+            absolute precision, and zero pain.</p>
+          <div class="hero-cta-row">
+            <a href="appointment.html" class="btn btn-white" style="font-size:14px;padding:13px 26px">Book Appointment
+              <i class="fa-solid fa-calendar-check"></i></a>
+            <a href="services.html" class="btn btn-ghost" style="font-size:14px;padding:13px 26px">Our Services</a>
+          </div>
+          <div class="hero-review">
+            <div class="hero-avatars">
+              <img src="image/patient1.png" alt="Patient">
+              <img src="image/patient2.png" alt="Patient">
+              <img src="image/patient3.png" alt="Patient">
+              <div class="hero-cnt">+10k</div>
+            </div>
+            <div class="hero-review-text">
+              <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                  class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <strong>4.9 / 5.0 Rating</strong>
+              <span>1,000+ verified reviews</span>
+            </div>
+            <div class="hero-sep"></div>
+            <div class="hero-stat"><strong
+                style="color:#FFD60A;text-shadow:0 0 12px rgba(255,214,10,.5)">1</strong><span>Branches</span></div>
+          </div>
+        </div>
+        <!-- CENTER PHOTO in Tooth Frame -->
+        <div class="hero-center">
+          <div class="tooth-frame-wrap">
+            <!-- Glowing tooth SVG outline (behind image) -->
+            <svg class="tooth-glow-svg" viewBox="0 0 300 460" width="316" height="476" fill="none"
+              xmlns="http://www.w3.org/2000/svg">
+              <path d="M 0,150 Q 0,0 150,0 Q 300,0 300,150 L 300,420 Q 300,460 260,460 L 40,460 Q 0,460 0,420 Z"
+                fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.45)" stroke-width="3" />
+            </svg>
+            <!-- Doctor photo clipped to tooth shape -->
+            <div class="tooth-img-clip">
+              <img src="image/Gemini_Generated_Image_qq1s4eqq1s4eqq1s.png" alt="Top Dental Specialist Gazipur">
+            </div>
+          </div>
+        </div>
+        <!-- RIGHT FORM -->
+        <div class="hero-form-wrap">
+          <div class="hero-form-card">
+            <div class="hero-form-head">
+              <h3>Book Appointment</h3>
+              <p>Or call us: <strong>01843-694400</strong></p>
+            </div>
+            <div class="hero-form-body">
+              <form onsubmit="heroFormSubmit(event)">
+                <div class="hf-field">
+                  <div class="hf-input-wrap">
+                    <i class="fa-regular fa-user"></i>
+                    <input type="text" name="fullName" placeholder="Patient Full Name" required>
+                  </div>
+                </div>
+                <div class="hf-field">
+                  <div class="hf-input-wrap">
+                    <i class="fa-solid fa-phone"></i>
+                    <input type="tel" name="phone" placeholder="Phone Number" required>
+                  </div>
+                </div>
+                <div class="hf-field">
+                  <div class="hf-input-wrap">
+                    <i class="fa-regular fa-envelope"></i>
+                    <input type="email" name="email" placeholder="Email Address (Optional)">
+                  </div>
+                </div>
+                <div class="hf-row">
+                  <div class="hf-field">
+                    <div class="hf-input-wrap">
+                      <i class="fa-regular fa-calendar"></i>
+                      <input type="date" name="date" required>
+                    </div>
+                  </div>
+                  <div class="hf-field">
+                    <div class="hf-input-wrap">
+                      <i class="fa-solid fa-user-doctor"></i>
+                      <select name="doctor" required>
+                        <option value="" disabled selected>Select Doctor</option>
+                        <option value="Dr. S. M. Ashraful Islam (Apu)">Dr. S. M. Ashraful Islam (Apu)</option>
+                        <option value="Dr. Nusrat Jahan Anni">Dr. Nusrat Jahan Anni</option>
+                        <option value="Any one who available">Any Available Doctor</option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+                <div class="hf-field">
+                  <div class="hf-input-wrap">
+                    <i class="fa-solid fa-tooth"></i>
+                    <select name="treatment" required>
+                      <option value="" disabled selected>Select Treatment</option>
+                      <option value="Dental Implant">Dental Implant</option>
+                      <option value="Root Canal Treatment">Root Canal Treatment</option>
+                      <option value="Composite Veneers">Composite Veneers</option>
+                      <option value="Dental Laser Treatment">Dental Laser Treatment</option>
+                      <option value="Scaling & Polishing">Scaling & Polishing</option>
+                      <option value="Midline Diastema">Midline Diastema</option>
+                      <option value="Dental Braces">Dental Braces</option>
+                      <option value="Mother & Child Care">Mother & Child Care</option>
+                      <option value="Wisdom Teeth Removal">Wisdom Teeth Removal</option>
+                      <option value="Dental Crowns">Dental Crowns</option>
+                      <option value="Clear Aligners">Clear Aligners</option>
+                      <option value="General Consultation">General Consultation</option>
+                    </select>
+                  </div>
+                </div>
+                <button type="submit" class="hf-btn">Confirm Appointment <i
+                    class="fa-solid fa-arrow-right"></i></button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-wave" style="margin-top:40px">
+      <svg viewBox="0 0 1440 90" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,60 C240,100 480,20 720,60 C960,100 1200,20 1440,60 L1440,90 L0,90 Z" fill="#ffffff" opacity=".12" />
+        <path d="M0,70 C360,110 1080,30 1440,70 L1440,90 L0,90 Z" fill="#ffffff" />
+      </svg>
+    </div>
+  </section>
+
+  <script>
+    (function () {
+      var c = document.getElementById('heroCanvas');
+      if (!c) return;
+      var ctx = c.getContext('2d');
+      var pts = [];
+      function resize() { c.width = c.offsetWidth; c.height = c.offsetHeight; }
+      resize(); window.addEventListener('resize', resize);
+      for (var i = 0; i < 80; i++) pts.push({ x: Math.random() * c.width, y: Math.random() * c.height, r: Math.random() * 2 + .5, vx: (Math.random() - .5) * .3, vy: (Math.random() - .5) * .3, a: Math.random() * .7 + .1 });
+      function draw() {
+        ctx.clearRect(0, 0, c.width, c.height);
+        pts.forEach(function (p) {
+          p.x += p.vx; p.y += p.vy;
+          if (p.x < 0 || p.x > c.width) p.vx *= -1;
+          if (p.y < 0 || p.y > c.height) p.vy *= -1;
+          ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(255,255,255,' + p.a + ')'; ctx.fill();
+        });
+        for (var i = 0; i < pts.length; i++) {
+          for (var j = i + 1; j < pts.length; j++) {
+            var dx = pts[i].x - pts[j].x, dy = pts[i].y - pts[j].y, d = Math.sqrt(dx * dx + dy * dy);
+            if (d < 120) {
+              ctx.beginPath(); ctx.moveTo(pts[i].x, pts[i].y); ctx.lineTo(pts[j].x, pts[j].y);
+              ctx.strokeStyle = 'rgba(255,255,255,' + (0.15 * (1 - d / 120)) + ')'; ctx.lineWidth = .5; ctx.stroke();
+            }
+          }
+        }
+        requestAnimationFrame(draw);
+      }
+      draw();
+    })();
+  </script>
+
+  <!-- STATS BAR -->
+  <div class="stats-bar">
+    <div class="container">
+      <div class="stat-item">
+        <div class="stat-icon"><i class="fa-solid fa-building-columns"></i></div>
+        <div class="stat-info"><strong data-en="1" data-bn="১">1</strong><span data-en="Modern Clinic" data-bn="অত্যাধুনিক ক্লিনিক">Modern Clinic</span></div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-icon"><i class="fa-solid fa-star"></i></div>
+        <div class="stat-info"><strong data-en="4.9 / 5" data-bn="৪.৯ / ৫">4.9 / 5</strong><span data-en="Patient Rating" data-bn="পেশেন্ট রেটিং">Patient Rating</span></div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-icon"><i class="fa-solid fa-face-smile"></i></div>
+        <div class="stat-info"><strong data-en="4500+" data-bn="৪৫০০+">4500+</strong><span data-en="Happy Patients" data-bn="রোগী">Happy Patients</span></div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-icon"><i class="fa-solid fa-syringe"></i></div>
+        <div class="stat-info"><strong data-en="800+" data-bn="৮০০+">800+</strong><span data-en="Root Canal Treatments" data-bn="রুট ক্যানেল ট্রিটমেন্ট">Root Canal Treatments</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WHY CHOOSE US -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-tag"><i class="fa-solid fa-circle-check"></i> Why Choose Us</div>
+        <h2 class="section-h">Gazipur's Most Trusted<br>Dental Specialists</h2>
+        <p class="section-sub">Specialist expertise, genuine compassion &mdash; in a fully sterile, modern clinical
+          environment.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal d1">
+          <div class="why-icon"><i class="fa-solid fa-user-doctor"></i></div>
+          <h4>BDS Specialist Surgeons</h4>
+          <p>BM&amp;DC registered surgeons trained at Dhaka University with years of specialized clinical experience.
+          </p>
+        </div>
+        <div class="why-card reveal d2">
+          <div class="why-icon"><i class="fa-solid fa-tooth"></i></div>
+          <h4>Painless Procedures</h4>
+          <p>Modern local anaesthetic techniques and a gentle approach ensure every visit is completely comfortable.</p>
+        </div>
+        <div class="why-card reveal d3">
+          <div class="why-icon"><i class="fa-solid fa-shield-virus"></i></div>
+          <h4>100% Sterilized</h4>
+          <p>Fully autoclaved instruments and international hygiene protocols ensure your absolute safety.</p>
+        </div>
+        <div class="why-card reveal d4">
+          <div class="why-icon"><i class="fa-solid fa-microscope"></i></div>
+          <h4>Advanced Technology</h4>
+          <p>Digital X-ray, rotary endodontics, and modern implant systems for precise and efficient results.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section section-grey">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-tag"><i class="fa-solid fa-stethoscope"></i> Our Treatments</div>
+        <h2 class="section-h">Comprehensive Dental<br>Services Under One Roof</h2>
+        <p class="section-sub">From routine care to complex procedures &mdash; our specialist team handles it all with
+          precision and care.</p>
+      </div>
+      <div class="services-grid">
+        <div class="svc-card reveal d1">
+          <div class="svc-img"><img src="image/dental_implant.png" alt="Dental Implant">
+            <div class="svc-num">01</div>
+          </div>
+          <div class="svc-body">
+            <div class="svc-icon"><i class="fa-solid fa-tooth"></i></div>
+            <h3>Dental Implant</h3>
+            <p>Permanent titanium implant posts with custom ceramic crowns to seamlessly replace missing teeth.</p><a
+              href="services.html" class="svc-arrow">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="svc-card reveal d2">
+          <div class="svc-img"><img src="image/root_canal.png" alt="Root Canal Treatment">
+            <div class="svc-num">02</div>
+          </div>
+          <div class="svc-body">
+            <div class="svc-icon"><i class="fa-solid fa-syringe"></i></div>
+            <h3>Root Canal Treatment</h3>
+            <p>Advanced, 100% painless rotary therapy to save infected teeth and preserve your natural smile.</p><a
+              href="services.html" class="svc-arrow">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="svc-card reveal d3">
+          <div class="svc-img"><img src="image/composite_veneers.png" alt="Composite Veneers">
+            <div class="svc-num">03</div>
+          </div>
+          <div class="svc-body">
+            <div class="svc-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+            <h3>Composite Veneers</h3>
+            <p>Custom-sculpted aesthetic veneers to restore color, shape, and perfect your smile.</p><a
+              href="services.html" class="svc-arrow">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="svc-card reveal d1">
+          <div class="svc-img"><img src="image/laser_treatment.png" alt="Dental Laser Treatment">
+            <div class="svc-num">04</div>
+          </div>
+          <div class="svc-body">
+            <div class="svc-icon"><i class="fa-solid fa-bolt"></i></div>
+            <h3>Dental Laser Treatment</h3>
+            <p>Precise laser tools for modern suture-free, bleed-free, and pain-free clinical treatments.</p><a
+              href="services.html" class="svc-arrow">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="svc-card reveal d2">
+          <div class="svc-img"><img src="image/scaling_polishing.png" alt="Scaling &amp; Polishing">
+            <div class="svc-num">05</div>
+          </div>
+          <div class="svc-body">
+            <div class="svc-icon"><i class="fa-solid fa-sparkles"></i></div>
+            <h3>Scaling &amp; Polishing</h3>
+            <p>Professional deep scaling and polishing to remove plaque, stains, and restore fresh breath.</p><a
+              href="services.html" class="svc-arrow">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="svc-card reveal d3">
+          <div class="svc-img"><img src="image/midline_diastema.png" alt="Midline Diastema">
+            <div class="svc-num">06</div>
+          </div>
+          <div class="svc-body">
+            <div class="svc-icon"><i class="fa-solid fa-arrows-left-right-to-line"></i></div>
+            <h3>Midline Diastema</h3>
+            <p>Premium composite bonding and alignment to close gaps between your front teeth naturally.</p><a
+              href="services.html" class="svc-arrow">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="svc-card reveal d1">
+          <div class="svc-img"><img src="image/dental_braces.png" alt="Dental Braces">
+            <div class="svc-num">07</div>
+          </div>
+          <div class="svc-body">
+            <div class="svc-icon"><i class="fa-solid fa-teeth-open"></i></div>
+            <h3>Dental Braces</h3>
+            <p>Highly effective metal and aesthetic ceramic braces to straighten crooked teeth precisely.</p><a
+              href="services.html" class="svc-arrow">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="svc-card reveal d2">
+          <div class="svc-img"><img src="image/mother_child_care.png" alt="Mother &amp; Child Care">
+            <div class="svc-num">08</div>
+          </div>
+          <div class="svc-body">
+            <div class="svc-icon"><i class="fa-solid fa-baby-carriage"></i></div>
+            <h3>Mother &amp; Child Care</h3>
+            <p>Gentle preventive pediatric dental care and comprehensive family plans for mothers and kids.</p><a
+              href="services.html" class="svc-arrow">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="svc-card reveal d3">
+          <div class="svc-img"><img src="image/wisdom_teeth.png" alt="Wisdom Teeth Removal">
+            <div class="svc-num">09</div>
+          </div>
+          <div class="svc-body">
+            <div class="svc-icon"><i class="fa-solid fa-scalpel"></i></div>
+            <h3>Wisdom Teeth Removal</h3>
+            <p>Safe and painless extraction of impacted third molars in a completely sterile setting.</p><a
+              href="services.html" class="svc-arrow">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="svc-card reveal d1">
+          <div class="svc-img"><img src="image/dental_crowns.png" alt="Dental Crowns">
+            <div class="svc-num">10</div>
+          </div>
+          <div class="svc-body">
+            <div class="svc-icon"><i class="fa-solid fa-crown"></i></div>
+            <h3>Dental Crowns</h3>
+            <p>Durable ceramic and zirconia caps to restore strength and structure to broken teeth.</p><a
+              href="services.html" class="svc-arrow">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="svc-card reveal d2">
+          <div class="svc-img"><img src="image/clear_aligners.png" alt="Clear Aligners">
+            <div class="svc-num">11</div>
+          </div>
+          <div class="svc-body">
+            <div class="svc-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3>Clear Aligners</h3>
+            <p>Virtually invisible aligner trays to straighten your teeth comfortably without metal wires.</p><a
+              href="services.html" class="svc-arrow">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="svc-card reveal d3">
+          <div class="svc-img"><img src="image/general_consultation.png" alt="General Consultation">
+            <div class="svc-num">12</div>
+          </div>
+          <div class="svc-body">
+            <div class="svc-icon"><i class="fa-solid fa-clipboard-user"></i></div>
+            <h3>General Consultation</h3>
+            <p>Detailed oral health checks, clinical diagnostics, and comprehensive preventative checkups.</p><a
+              href="services.html" class="svc-arrow">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="text-center reveal" style="margin-top:52px;">
+        <a href="services.html" class="btn btn-primary">View All Services <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-wrap reveal-left">
+          <div class="about-img"><img src="image/hero_doctor.png" alt="Dr. S.M. Ashraful Islam at Top Dental"></div>
+          <div class="about-badge"><strong>7+</strong><span>Years of<br>Excellence</span></div>
+        </div>
+        <div class="about-content reveal-right">
+          <div class="section-tag"><i class="fa-solid fa-hospital"></i> About Our Clinic</div>
+          <h2 class="section-h">Gazipur's Premier Dental Care Centre</h2>
+          <p style="font-size:16px;color:var(--mist);line-height:1.7;margin-bottom:0;">Founded by Dr. S.M. Ashraful
+            Islam (Apu), Top Dental was built with a single mission: make world-class dental care accessible to every
+            family in Gazipur. With over 7 years of specialist practice, we have treated over 10,000 patients at our
+            state-of-the-art branch.</p>
+          <ul class="about-list">
+            <li><i class="fa-solid fa-check"></i> BM&amp;DC Registered Specialist Dental Surgeons</li>
+            <li><i class="fa-solid fa-check"></i> 100% Sterilized &mdash; international safety standards</li>
+            <li><i class="fa-solid fa-check"></i> Modern digital X-ray and rotary endodontic systems</li>
+            <li><i class="fa-solid fa-check"></i> Dedicated mother &amp; child dental care programme</li>
+            <li><i class="fa-solid fa-check"></i> Conveniently located modern clinic in Gazipur</li>
+          </ul>
+          <div style="display:flex;gap:14px;flex-wrap:wrap;">
+            <a href="doctors.html" class="btn btn-primary">Meet Our Doctors <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="appointment.html" class="btn btn-outline-teal">Book Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOCTORS -->
+  <section class="section section-grey">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-tag"><i class="fa-solid fa-user-doctor"></i> The Specialists</div>
+        <h2 class="section-h">Meet Our Expert<br>Dental Surgeons</h2>
+        <p class="section-sub">Led by elite BDS surgeons from Dhaka University, combining rigorous academic training
+          with real-world clinical excellence.</p>
+      </div>
+      <div class="doc-grid">
+        <div class="doc-card reveal-left">
+          <div class="doc-photo"><img src="image/WhatsApp Image 2026-05-13 at 10.27.05 AM.jpeg"
+              alt="Dr. S. M. Ashraful Islam (Apu)"></div>
+          <div class="doc-info">
+            <span class="doc-tag"><i class="fa-solid fa-certificate"></i> BM&amp;DC Reg: 8991</span>
+            <h3 class="doc-name">Dr. S. M. Ashraful Islam (Apu)</h3>
+            <p class="doc-role"><i class="fa-solid fa-user-doctor"></i> Medical Officer &amp; Dental Surgeon</p>
+            <ul class="doc-quals">
+              <li><i class="fa-solid fa-circle-check"></i> BDS &ndash; Dhaka University</li>
+              <li><i class="fa-solid fa-circle-check"></i> PGT (Oral &amp; Maxillofacial Surgery)</li>
+              <li><i class="fa-solid fa-circle-check"></i> PGT (Conservative Dentistry &amp; Endodontics)</li>
+              <li><i class="fa-solid fa-circle-check"></i> Special Trained in Implant &amp; Orthodontics</li>
+            </ul>
+            <div class="doc-btn"><a href="appointment.html" class="btn btn-primary"
+                style="width:100%;justify-content:center;">Book Dr. Apu <i class="fa-solid fa-calendar-check"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="doc-card reveal-right">
+          <div class="doc-photo"><img src="image/WhatsApp Image 2026-05-13 at 10.27.5 AM.jpeg"
+              alt="Dr. Nusrat Jahan Anni"></div>
+          <div class="doc-info">
+            <span class="doc-tag"><i class="fa-solid fa-certificate"></i> BM&amp;DC Reg: 11925</span>
+            <h3 class="doc-name">Dr. Nusrat Jahan Anni</h3>
+            <p class="doc-role"><i class="fa-solid fa-user-doctor"></i> Oral &amp; Dental Surgeon</p>
+            <ul class="doc-quals">
+              <li><i class="fa-solid fa-circle-check"></i> BDS &ndash; Dhaka University</li>
+              <li><i class="fa-solid fa-circle-check"></i> Oral &amp; Dental Surgeon</li>
+              <li><i class="fa-solid fa-circle-check"></i> PGT (Oral &amp; Maxillofacial Surgery)</li>
+              <li><i class="fa-solid fa-circle-check"></i> Special Trained in Rotary Endodontics</li>
+            </ul>
+            <div class="doc-btn"><a href="appointment.html" class="btn btn-primary"
+                style="width:100%;justify-content:center;">Book Dr. Ani <i class="fa-solid fa-calendar-check"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATIONS -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-tag"><i class="fa-solid fa-location-dot"></i> Visit Us</div>
+        <h2 class="section-h">Our Modern Clinic in Gazipur</h2>
+        <p class="section-sub">Experience world-class dental care at our convenient location.</p>
+      </div>
+      <div class="loc-grid" style="grid-template-columns: 1fr; max-width: 600px; margin: 56px auto 0;">
+        <div class="loc-card reveal">
+          <div class="loc-icon"><i class="fa-solid fa-house-medical"></i></div>
+          <h3>Shimultali Branch, Gazipur</h3>
+          <div class="loc-row"><i class="fa-solid fa-location-dot"></i>
+            <div>
+              <h5>Address</h5>
+              <p>434, Shop A/2, Habib Complex, Shimultali, Ward-24, Gazipur-1703</p>
+            </div>
+          </div>
+          <div class="loc-row"><i class="fa-regular fa-clock"></i>
+            <div>
+              <h5>Open Days</h5>
+              <p>Open 7 Days a Week &mdash; 4:00 PM to 9:30 PM</p>
+            </div>
+          </div>
+          <div class="loc-row"><i class="fa-solid fa-phone"></i>
+            <div>
+              <h5>Helpline</h5>
+              <p>01843-694400 / 01717-079593</p>
+            </div>
+          </div>
+          <a href="appointment.html" class="btn btn-primary"
+            style="margin-top:24px;width:100%;justify-content:center;">Book Appointment <i
+              class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <section class="cta-strip">
+    <div class="container cta-inner">
+      <div class="cta-text reveal-left">
+        <h2>Ready for Your Perfect Smile?</h2>
+        <p>Schedule your consultation today &mdash; painless, transparent, and tailored to you.</p>
+      </div>
+      <div class="cta-btns reveal-right">
+        <a href="appointment.html" class="btn btn-white">Book Appointment <i class="fa-solid fa-calendar-check"></i></a>
+        <a href="tel:01843694400" class="btn btn-ghost"><i class="fa-solid fa-phone"></i> 01843-694400</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="image/logo_nobg.png" alt="Top Dental" class="footer-logo">
+          <p class="footer-about">Dr. Apu's Top Dental &mdash; Gazipur's most advanced, painless dental clinic.
+            Specialist BDS surgeons. Cosmetic Dentistry, Orthodontics &amp; Implant Centre.</p>
+          <div class="footer-socials">
+            <a href="https://web.facebook.com/topdentalbd" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="services.html">Our Services</a>
+            <a href="doctors.html">Our Doctors</a>
+            <a href="appointment.html">Book Appointment</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Treatments</h4>
+          <div class="footer-links">
+            <a href="services.html">Dental Implants</a>
+            <a href="services.html">Root Canal</a>
+            <a href="services.html">Orthodontics</a>
+            <a href="services.html">Cosmetic Dentistry</a>
+            <a href="services.html">Oral Surgery</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact-row"><i class="fa-solid fa-phone"></i>
+            <div><strong>Helpline</strong>
+              <p>01843-694400 / 01717-079593</p>
+            </div>
+          </div>
+          <div class="footer-contact-row"><i class="fa-solid fa-location-dot"></i>
+            <div><strong>Clinic Location</strong>
+              <p>434, Habib Complex, Shimultali, Gazipur-1703</p>
+            </div>
+          </div>
+          <div class="footer-contact-row"><i class="fa-regular fa-clock"></i>
+            <div><strong>Hours</strong>
+              <p>4:00 PM &ndash; 9:30 PM Daily</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Top Dental Clinic, Gazipur. All rights reserved. BM&amp;DC Registered.</p>
+        <p>Cosmetic Dentistry &middot; Orthodontics &middot; Implant Centre</p>
+        <p style="margin-top: 8px; padding-bottom: 120px; position: relative; z-index: 999999;">Developed by <a href="https://www.facebook.com/EvoRiseSolutions" style="color: var(--blue, #2563eb); text-decoration: none; font-weight: 700; pointer-events: all; display: inline-block;" onclick="window.location.href='https://www.facebook.com/EvoRiseSolutions';">EvoRise Solutions</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    function heroFormSubmit(e) {
+      e.preventDefault();
+      const form = e.target;
+      const btn = form.querySelector('.hf-btn');
+      const originalHtml = btn.innerHTML;
+
+      btn.classList.add('loading');
+      btn.innerHTML = 'Processing... <i class="fa-solid fa-spinner"></i>';
+
+      const data = new FormData(form);
+      const gfd = new URLSearchParams();
+      gfd.append('entry.594877297', data.get('fullName') || '');
+      gfd.append('entry.1032136079', data.get('phone') || '');
+      gfd.append('entry.1038614004', data.get('email') || '');
+      gfd.append('entry.2067120929', data.get('treatment') || '');
+      gfd.append('entry.829868385', data.get('date') || '');
+      gfd.append('entry.614913213', data.get('doctor') || 'Any one who available');
+      gfd.append('entry.871642070', '(Quick Book)');
+      fetch('https://docs.google.com/forms/d/e/1FAIpQLSf7p9tPMNVA7xnhU3jPF3cjy4vPyQZDl_v4dIFDaCWA2UN4og/formResponse', {
+        method: 'POST', mode: 'no-cors',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: gfd
+      }).then(() => {
+        btn.classList.remove('loading');
+        btn.classList.add('success');
+        btn.innerHTML = 'Confirmed! <i class="fa-solid fa-check"></i>';
+        setTimeout(() => { btn.innerHTML = originalHtml; btn.classList.remove('success'); form.reset(); }, 4000);
+      }).catch(() => {
+        btn.classList.remove('loading');
+        btn.innerHTML = 'Error. Call Us! <i class="fa-solid fa-xmark"></i>';
+        btn.style.background = '#ef4444';
+        setTimeout(() => { btn.innerHTML = originalHtml; btn.style.background = ''; }, 4000);
+      });
+    }
+  </script>
+  <script src="lang.js"></script>
+  <script src="button-fx.js"></script>
+  <!-- WhatsApp Widget -->
+  <div class="wa-widget-container">
+    <div class="wa-popup" id="waPopup">
+      <div class="wa-popup-header">
+        <div class="wa-header-info">
+          <i class="fa-brands fa-whatsapp"></i>
+          <div>
+            <strong>Top Dental Clinic</strong>
+            <span data-en="Typically replies instantly" data-bn="সাধারণত সাথে সাথে উত্তর দেয়">Typically replies instantly</span>
+          </div>
+        </div>
+        <button class="wa-close" onclick="closeWaPopup()"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="wa-popup-body">
+        <div class="wa-message">
+          <strong data-en="Dr. Apu" data-bn="ডাঃ অপু">Dr. Apu</strong>
+          <p data-en="Hello! 👋 How can we help you today?" data-bn="হ্যালো! 👋 আমরা আপনাকে কীভাবে সাহায্য করতে পারি?">Hello! 👋 How can we help you today?</p>
+          <span class="wa-time">Just now</span>
+        </div>
+      </div>
+      <div class="wa-popup-footer">
+        <a href="https://wa.me/8801843694400" target="_blank" class="wa-btn" data-en="Start Chat" data-bn="চ্যাট শুরু করুন">Start Chat</a>
+      </div>
+    </div>
+    <button class="wa-float-btn" onclick="toggleWaPopup()">
+      <i class="fa-brands fa-whatsapp"></i>
+    </button>
+  </div>
+
+</body>
+
+</html>
